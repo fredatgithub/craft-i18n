@@ -1,0 +1,4739 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: craft-i18n common\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n>=2 && n<=4 ? 1 : 2);\n"
+
+msgid "% of all commits"
+msgstr "% všetkých commitov"
+
+msgid "(Custom)"
+msgstr "(Vlastné)"
+
+msgid "(none)"
+msgstr "(žiadne)"
+
+#, fuzzy
+msgid "1 file"
+msgstr "1 súbor"
+
+#, fuzzy
+msgid "16 bit"
+msgstr "16 bitov"
+
+#, fuzzy
+msgid "24 bit"
+msgstr "24 bitov"
+
+#, fuzzy
+msgid "24 bits/pixel"
+msgstr "24 bitov/pixel"
+
+#, fuzzy
+msgid "32 bit"
+msgstr "32 bitov"
+
+#, fuzzy
+msgid "32 bits/pixel"
+msgstr "32 bitov/pixel"
+
+#, fuzzy
+msgid "8 bit"
+msgstr "8 bitov"
+
+msgid "About"
+msgstr "O aplikácii"
+
+#, fuzzy
+msgid "Absolute"
+msgstr "Absolútne"
+
+#, fuzzy
+msgid "Absolute Colorimetric"
+msgstr "Absolútny kolorimetrický"
+
+#, fuzzy
+msgid "Accented Edges"
+msgstr "Zvýraznené hrany"
+
+msgid "Accessibility"
+msgstr "Prístupnosť"
+
+#, fuzzy
+msgid "Accurate"
+msgstr "Presné"
+
+#, fuzzy
+msgid "Actions"
+msgstr "Akcie"
+
+#, fuzzy
+msgid "Activate Panel"
+msgstr "Aktivovať panel"
+
+#, fuzzy
+msgid "Active"
+msgstr "Aktívne"
+
+#, fuzzy
+msgid "Actual Size"
+msgstr "Skutočná veľkosť"
+
+#, fuzzy
+msgid "Adaptive"
+msgstr "Adaptívne"
+
+msgid "Add"
+msgstr "Pridať"
+
+msgid "Add a comment"
+msgstr "Pridať komentár"
+
+#, fuzzy
+msgid "Add Guide"
+msgstr "Pridať vodiacu čiaru"
+
+msgid "Add to Dictionary"
+msgstr "Pridať do slovníka"
+
+#, fuzzy
+msgid "Add to favorites"
+msgstr "Pridať medzi obľúbené"
+
+#, fuzzy
+msgid "Add to Swatches"
+msgstr "Pridať do vzorkovníka"
+
+msgid "Adjust"
+msgstr "Upraviť"
+
+#, fuzzy
+msgid "Adjustments"
+msgstr "Úpravy"
+
+msgid "Advanced"
+msgstr "Rozšírené"
+
+msgid "Align"
+msgstr "Zarovnať"
+
+#, fuzzy
+msgid "Align center"
+msgstr "Zarovnať na stred"
+
+msgid "Align Left"
+msgstr "Zarovnať doľava"
+
+#, fuzzy
+msgid "Align left"
+msgstr "Zarovnať doľava"
+
+msgid "Align Right"
+msgstr "Zarovnať doprava"
+
+#, fuzzy
+msgid "Align right"
+msgstr "Zarovnať doprava"
+
+msgid "Align Text"
+msgstr "Zarovnať text"
+
+#, fuzzy
+msgid "Align to Selection"
+msgstr "Zarovnať podľa výberu"
+
+msgid "Alignment"
+msgstr "Zarovnanie"
+
+msgid "Alignment:"
+msgstr "Zarovnanie:"
+
+msgid "All"
+msgstr "Všetko"
+
+msgid "All Caps"
+msgstr "Všetky veľké písmená"
+
+#, fuzzy
+msgid "All Categories"
+msgstr "Všetky kategórie"
+
+msgid "All files"
+msgstr "Všetky súbory"
+
+#, fuzzy
+msgid "All Layers"
+msgstr "Všetky vrstvy"
+
+msgid "All pages"
+msgstr "Všetky strany"
+
+#, fuzzy
+msgid "All Slices"
+msgstr "Všetky výrezy"
+
+#, fuzzy
+msgid "Alpha"
+msgstr "Alfa"
+
+#, fuzzy
+msgid "Alt"
+msgstr "Alt"
+
+#, fuzzy
+msgid "Always"
+msgstr "Vždy"
+
+#, fuzzy
+msgid "Amount"
+msgstr "Miera"
+
+#, fuzzy
+msgid "Amount:"
+msgstr "Miera:"
+
+msgid "Angle"
+msgstr "Uhol"
+
+#, fuzzy
+msgid "Angle:"
+msgstr "Uhol:"
+
+#, fuzzy
+msgid "Angular"
+msgstr "Uhlový"
+
+msgid "Animation"
+msgstr "Animácia"
+
+#, fuzzy
+msgid "Animation effects"
+msgstr "Animačné efekty"
+
+#, fuzzy
+msgid "Anti-Alias"
+msgstr "Vyhladzovanie"
+
+#, fuzzy
+msgid "Anti-alias"
+msgstr "Vyhladzovanie"
+
+#, fuzzy
+msgid "Any"
+msgstr "Ľubovoľné"
+
+#, fuzzy
+msgid "Appearance"
+msgstr "Vzhľad"
+
+#, fuzzy
+msgctxt "theme"
+msgid "Appearance"
+msgstr "Vzhľad"
+
+#, fuzzy
+msgid "Appearance Settings…"
+msgstr "Nastavenia vzhľadu…"
+
+#, fuzzy
+msgid "Application"
+msgstr "Aplikácia"
+
+msgid "Apply"
+msgstr "Použiť"
+
+msgid "Apply Character Style"
+msgstr "Použiť znakový štýl"
+
+#, fuzzy
+msgid "Apply Data Set"
+msgstr "Použiť množinu údajov"
+
+msgid "Apply to:"
+msgstr "Použiť na:"
+
+#, fuzzy
+msgid "Arc"
+msgstr "Oblúk"
+
+msgid "Area"
+msgstr "Plocha"
+
+msgid "Arrange"
+msgstr "Usporiadať"
+
+msgid "Arrow"
+msgstr "Šípka"
+
+msgid "Arrows"
+msgstr "Šípky"
+
+#, fuzzy
+msgid "Artboard"
+msgstr "Kresliaca plocha"
+
+#, fuzzy
+msgid "Artboards"
+msgstr "Kresliace plochy"
+
+#, fuzzy
+msgid "ArtCraft"
+msgstr "ArtCraft"
+
+#, fuzzy
+msgid "ArtCraft Website"
+msgstr "Webová stránka ArtCraft"
+
+#, fuzzy
+msgid "ArtCraft website"
+msgstr "Webová stránka ArtCraft"
+
+#, fuzzy
+msgid "Artistic"
+msgstr "Umelecké"
+
+msgid "Ascending"
+msgstr "Vzostupne"
+
+#, fuzzy
+msgid "Aspect Ratio"
+msgstr "Pomer strán"
+
+msgid "Assign"
+msgstr "Priradiť"
+
+#, fuzzy
+msgid "Assign Profile…"
+msgstr "Priradiť profil…"
+
+#, fuzzy
+msgid "Audio"
+msgstr "Zvuk"
+
+msgid "Author"
+msgstr "Autor"
+
+#, fuzzy
+msgid "Author:"
+msgstr "Autor:"
+
+msgid "Auto"
+msgstr "Automaticky"
+
+msgid "Auto ({percent}%)"
+msgstr "Automaticky ({percent} %)"
+
+#, fuzzy
+msgid "Auto Color"
+msgstr "Automatické farby"
+
+#, fuzzy
+msgid "Automate"
+msgstr "Automatizovať"
+
+msgid "Automatic"
+msgstr "Automaticky"
+
+#, fuzzy
+msgid "Automatically"
+msgstr "Automaticky"
+
+msgid "AutoSave"
+msgstr "Automatické ukladanie"
+
+#, fuzzy
+msgid "Available"
+msgstr "Dostupné"
+
+#, fuzzy
+msgid "Average"
+msgstr "Priemer"
+
+#, fuzzy
+msgid "Background"
+msgstr "Pozadie"
+
+#, fuzzy
+msgid "Background Color"
+msgstr "Farba pozadia"
+
+#, fuzzy
+msgid "Background Contents"
+msgstr "Obsah pozadia"
+
+msgid "Backspace"
+msgstr "Backspace"
+
+#, fuzzy
+msgid "Balance"
+msgstr "Vyváženie"
+
+msgid "Bar"
+msgstr "Pruh"
+
+#, fuzzy
+msgid "Baseline"
+msgstr "Základná čiara"
+
+#, fuzzy
+msgid "Baseline Shift"
+msgstr "Posun základnej čiary"
+
+#, fuzzy
+msgid "Basic"
+msgstr "Základné"
+
+#, fuzzy
+msgid "Basic Latin"
+msgstr "Základná latinka"
+
+#, fuzzy
+msgid "Batch"
+msgstr "Dávka"
+
+#, fuzzy
+msgid "Batch…"
+msgstr "Dávkové spracovanie…"
+
+#, fuzzy
+msgid "Bend:"
+msgstr "Ohyb:"
+
+#, fuzzy
+msgid "Bicubic"
+msgstr "Bikubická"
+
+msgid "Binary assets added"
+msgstr "Pridané binárne súbory"
+
+msgid "Binary assets removed"
+msgstr "Odstránené binárne súbory"
+
+#, fuzzy
+msgid "Bitmap"
+msgstr "Bitová mapa"
+
+#, fuzzy
+msgid "Black"
+msgstr "Čierna"
+
+#, fuzzy
+msgid "Black & White"
+msgstr "Čiernobiele"
+
+#, fuzzy
+msgid "Black and white"
+msgstr "Čiernobiele"
+
+#, fuzzy
+msgid "Black Intensity"
+msgstr "Intenzita čiernej"
+
+#, fuzzy
+msgid "Blacks"
+msgstr "Čierne tóny"
+
+#, fuzzy
+msgid "Blend Mode"
+msgstr "Režim prelínania"
+
+#, fuzzy
+msgid "Blending Mode"
+msgstr "Režim prelínania"
+
+#, fuzzy
+msgid "Block"
+msgstr "Blok"
+
+#, fuzzy
+msgid "Blocks"
+msgstr "Bloky"
+
+#, fuzzy
+msgid "Blue"
+msgstr "Modrá"
+
+#, fuzzy
+msgid "Blur"
+msgstr "Rozostrenie"
+
+#, fuzzy
+msgid "Blur Angle"
+msgstr "Uhol rozostrenia"
+
+msgid "Bold"
+msgstr "Tučné"
+
+msgid "Border"
+msgstr "Orámovanie"
+
+#, fuzzy
+msgid "Border Thickness"
+msgstr "Hrúbka okraja"
+
+msgid "Borders"
+msgstr "Orámovania"
+
+#, fuzzy
+msgid "Both"
+msgstr "Obe"
+
+#, fuzzy
+msgid "Both sides"
+msgstr "Obe strany"
+
+msgid "Bottom"
+msgstr "Dole"
+
+#, fuzzy
+msgid "Bottom Left"
+msgstr "Vľavo dole"
+
+#, fuzzy
+msgid "Bottom Right"
+msgstr "Vpravo dole"
+
+msgid "Bottom:"
+msgstr "Dole:"
+
+msgid "Break Link"
+msgstr "Zrušiť prepojenie"
+
+#, fuzzy
+msgid "Brick"
+msgstr "Tehla"
+
+#, fuzzy
+msgid "Brightness"
+msgstr "Jas"
+
+msgid "Bring Forward"
+msgstr "Preniesť dopredu"
+
+#, fuzzy
+msgid "Bring to Front"
+msgstr "Preniesť úplne dopredu"
+
+#, fuzzy
+msgid "Brown"
+msgstr "Hnedá"
+
+#, fuzzy
+msgid "Browse"
+msgstr "Prehľadávať"
+
+msgid "Browse…"
+msgstr "Prehľadávať…"
+
+#, fuzzy
+msgid "Brush Size"
+msgstr "Veľkosť štetca"
+
+#, fuzzy
+msgid "Brush Strokes"
+msgstr "Ťahy štetcom"
+
+#, fuzzy
+msgid "Brushes"
+msgstr "Štetce"
+
+#, fuzzy
+msgid "Bulge"
+msgstr "Vydutie"
+
+msgid "Bullet"
+msgstr "Odrážka"
+
+#, fuzzy
+msgid "Burlap"
+msgstr "Vrecovina"
+
+#, fuzzy
+msgid "Calculate"
+msgstr "Vypočítať"
+
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#, fuzzy
+msgid "Canvas"
+msgstr "Plátno"
+
+msgid "Caption"
+msgstr "Titulok"
+
+#, fuzzy
+msgid "Cascade"
+msgstr "Kaskáda"
+
+#, fuzzy
+msgid "Case Sensitive"
+msgstr "Rozlišovať veľké a malé písmená"
+
+msgid "Category"
+msgstr "Kategória"
+
+#, fuzzy
+msgid "Category:"
+msgstr "Kategória:"
+
+msgid "Cell Size"
+msgstr "Veľkosť bunky"
+
+msgid "Center"
+msgstr "Na stred"
+
+#, fuzzy
+msgid "Center X"
+msgstr "Stred X"
+
+#, fuzzy
+msgid "Center Y"
+msgstr "Stred Y"
+
+msgid "Centered"
+msgstr "Na stred"
+
+msgid "Centimeters"
+msgstr "Centimetre"
+
+#, fuzzy
+msgid "Chamfer"
+msgstr "Skosenie hrany"
+
+msgid "Change"
+msgstr "Zmeniť"
+
+#, fuzzy
+msgid "Change All"
+msgstr "Zmeniť všetko"
+
+msgid "Change Case"
+msgstr "Zmeniť veľkosť písmen"
+
+#, fuzzy
+msgid "Change Panel Layout"
+msgstr "Zmeniť rozloženie panelov"
+
+#, fuzzy
+msgid "Channel"
+msgstr "Kanál"
+
+#, fuzzy
+msgid "Channel Mixer"
+msgstr "Zmiešavač kanálov"
+
+#, fuzzy
+msgid "Channels"
+msgstr "Kanály"
+
+msgid "Character"
+msgstr "Znak"
+
+#, fuzzy
+msgid "Character Styles"
+msgstr "Štýly znakov"
+
+msgid "Characters"
+msgstr "Znaky"
+
+#, fuzzy
+msgid "Check for Updates"
+msgstr "Vyhľadať aktualizácie"
+
+#, fuzzy
+msgid "Check for updates"
+msgstr "Vyhľadať aktualizácie"
+
+#, fuzzy
+msgid "Check Spelling…"
+msgstr "Skontrolovať pravopis…"
+
+#, fuzzy
+msgid "Checkerboard"
+msgstr "Šachovnica"
+
+#, fuzzy
+msgid "Choose…"
+msgstr "Vybrať…"
+
+msgid "Circle"
+msgstr "Kruh"
+
+msgid "City"
+msgstr "Mesto"
+
+#, fuzzy
+msgid "Clarity"
+msgstr "Zreteľnosť"
+
+#, fuzzy
+msgid "Classic"
+msgstr "Klasické"
+
+msgid "Clear"
+msgstr "Vymazať"
+
+msgid "Clear All"
+msgstr "Vymazať všetko"
+
+#, fuzzy
+msgid "Clear Guides"
+msgstr "Odstrániť vodiace čiary"
+
+#, fuzzy
+msgid "Clear History"
+msgstr "Vymazať históriu"
+
+#, fuzzy
+msgid "Clear Recent Files"
+msgstr "Vymazať zoznam nedávnych súborov"
+
+msgid "Clipboard"
+msgstr "Schránka"
+
+#, fuzzy
+msgid "Clipping Mask"
+msgstr "Orezová maska"
+
+#, fuzzy
+msgid "Clone"
+msgstr "Klonovať"
+
+msgid "Close"
+msgstr "Zavrieť"
+
+#, fuzzy
+msgid "Close (Esc)"
+msgstr "Zavrieť (Esc)"
+
+#, fuzzy
+msgid "Close All"
+msgstr "Zavrieť všetko"
+
+#, fuzzy
+msgid "Close Panel"
+msgstr "Zavrieť panel"
+
+#, fuzzy
+msgid "Cmd"
+msgstr "Cmd"
+
+#, fuzzy
+msgid "CMYK Color"
+msgstr "Farby CMYK"
+
+#, fuzzy
+msgid "CMYK:"
+msgstr "CMYK:"
+
+#, fuzzy
+msgid "Coarse Dots"
+msgstr "Hrubé bodky"
+
+msgid "Collapse"
+msgstr "Zbaliť"
+
+#, fuzzy
+msgid "Collate"
+msgstr "Zoraďovať kópie"
+
+msgid "Color"
+msgstr "Farba"
+
+#, fuzzy
+msgid "Color Balance"
+msgstr "Vyváženie farieb"
+
+#, fuzzy
+msgid "Color Burn"
+msgstr "Stmavenie farieb"
+
+#, fuzzy
+msgid "Color Dodge"
+msgstr "Zosvetlenie farieb"
+
+#, fuzzy
+msgid "Color Management"
+msgstr "Správa farieb"
+
+#, fuzzy
+msgid "Color Mode"
+msgstr "Farebný režim"
+
+#, fuzzy
+msgid "Color Picker"
+msgstr "Výber farby"
+
+#, fuzzy
+msgid "Color Settings"
+msgstr "Nastavenia farieb"
+
+#, fuzzy
+msgid "Color Settings…"
+msgstr "Nastavenia farieb…"
+
+#, fuzzy
+msgid "Color Space"
+msgstr "Farebný priestor"
+
+#, fuzzy
+msgid "Color Swatches"
+msgstr "Vzorky farieb"
+
+#, fuzzy
+msgid "Color Table"
+msgstr "Tabuľka farieb"
+
+msgid "Color:"
+msgstr "Farba:"
+
+#, fuzzy
+msgid "Colorize"
+msgstr "Zafarbiť"
+
+msgid "Colors"
+msgstr "Farby"
+
+msgid "Colors:"
+msgstr "Farby:"
+
+#, fuzzy
+msgid "Color…"
+msgstr "Farba…"
+
+#, fuzzy
+msgid "Colour"
+msgstr "Farba"
+
+msgid "Column width"
+msgstr "Šírka stĺpca"
+
+msgid "Columns"
+msgstr "Stĺpce"
+
+msgid "Columns:"
+msgstr "Stĺpce:"
+
+msgid "Combine"
+msgstr "Spojiť"
+
+#, fuzzy
+msgid "Command"
+msgstr "Príkaz"
+
+msgid "Commands:"
+msgstr "Príkazy:"
+
+msgid "Comment"
+msgstr "Komentár"
+
+msgid "Comments"
+msgstr "Komentáre"
+
+msgid "Commits"
+msgstr "Commity"
+
+#, fuzzy
+msgid "Community"
+msgstr "Komunita"
+
+msgid "Company"
+msgstr "Spoločnosť"
+
+msgid "Compare"
+msgstr "Porovnať"
+
+msgid "Comparison"
+msgstr "Porovnanie"
+
+#, fuzzy
+msgid "Compatibility"
+msgstr "Kompatibilita"
+
+#, fuzzy
+msgid "Composite"
+msgstr "Kompozícia"
+
+#, fuzzy
+msgid "Compression"
+msgstr "Kompresia"
+
+#, fuzzy
+msgid "Cone"
+msgstr "Kužeľ"
+
+msgid "Contains"
+msgstr "Obsahuje"
+
+#, fuzzy
+msgid "Continue"
+msgstr "Pokračovať"
+
+#, fuzzy
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Contributors"
+msgstr "Prispievatelia"
+
+msgid "Convert"
+msgstr "Previesť"
+
+#, fuzzy
+msgid "Convert to Shape"
+msgstr "Previesť na tvar"
+
+#, fuzzy
+msgid "Convert to sRGB"
+msgstr "Previesť do sRGB"
+
+msgid "Copies"
+msgstr "Kópie"
+
+#, fuzzy
+msgid "Copies:"
+msgstr "Kópie:"
+
+msgid "Copy"
+msgstr "Kopírovať"
+
+msgid "Copyright"
+msgstr "Autorské práva"
+
+#, fuzzy
+msgid "Copyrighted"
+msgstr "Chránené autorským právom"
+
+#, fuzzy
+msgid "Corner"
+msgstr "Roh"
+
+#, fuzzy
+msgid "Corners"
+msgstr "Rohy"
+
+#, fuzzy
+msgid "Correction"
+msgstr "Korekcia"
+
+#, fuzzy
+msgid "Couldn't open {name}: {e}"
+msgstr "Nepodarilo sa otvoriť {name}: {e}"
+
+#. {name} placeholders are filled in when the app runs: keep each one, in any order.
+#, fuzzy
+msgctxt "@msg"
+msgid "Couldn't open {name}: {e}"
+msgstr "Nepodarilo sa otvoriť {name}: {e}"
+
+msgid "Country"
+msgstr "Krajina"
+
+#, fuzzy
+msgid "Crack Brightness"
+msgstr "Jas prasklín"
+
+#, fuzzy
+msgid "Crack Depth"
+msgstr "Hĺbka prasklín"
+
+#, fuzzy
+msgid "Crack Spacing"
+msgstr "Rozstup prasklín"
+
+msgid "Create"
+msgstr "Vytvoriť"
+
+#, fuzzy
+msgid "Create Clipping Mask"
+msgstr "Vytvoriť orezovú masku"
+
+msgid "Crop"
+msgstr "Orezať"
+
+#, fuzzy
+msgid "Cross"
+msgstr "Kríž"
+
+#, fuzzy
+msgid "Crosshatch"
+msgstr "Krížové šrafovanie"
+
+#, fuzzy
+msgid "Crystallize"
+msgstr "Kryštalizácia"
+
+#, fuzzy
+msgid "Crystallize…"
+msgstr "Kryštalizácia…"
+
+#, fuzzy
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Current"
+msgstr "Aktuálne"
+
+msgid "Current page"
+msgstr "Aktuálna strana"
+
+#, fuzzy
+msgid "Current Time"
+msgstr "Aktuálny čas"
+
+#, fuzzy
+msgid "Curvature"
+msgstr "Zakrivenie"
+
+#, fuzzy
+msgid "Curve"
+msgstr "Krivka"
+
+#, fuzzy
+msgid "Curves"
+msgstr "Krivky"
+
+#, fuzzy
+msgid "Curves…"
+msgstr "Krivky…"
+
+msgid "Custom"
+msgstr "Vlastné"
+
+msgid "Customize…"
+msgstr "Prispôsobiť…"
+
+msgid "Cut"
+msgstr "Vystrihnúť"
+
+#, fuzzy
+msgid "Cyan"
+msgstr "Azúrová"
+
+msgid "Dark"
+msgstr "Tmavé"
+
+#, fuzzy
+msgid "Dark Gray"
+msgstr "Tmavosivá"
+
+#, fuzzy
+msgid "Dark gray"
+msgstr "Tmavosivá"
+
+#, fuzzy
+msgid "Dark Strokes"
+msgstr "Tmavé ťahy"
+
+#, fuzzy
+msgid "Dark Theme"
+msgstr "Tmavá téma"
+
+#, fuzzy
+msgid "Darken"
+msgstr "Stmaviť"
+
+#, fuzzy
+msgid "Darkness"
+msgstr "Tmavosť"
+
+msgid "Dashed"
+msgstr "Prerušované"
+
+msgid "Data"
+msgstr "Údaje"
+
+#, fuzzy
+msgid "Data Sets"
+msgstr "Množiny údajov"
+
+#, fuzzy
+msgid "Date"
+msgstr "Dátum"
+
+msgid "Date and Time"
+msgstr "Dátum a čas"
+
+#, fuzzy
+msgid "Date Created"
+msgstr "Dátum vytvorenia"
+
+msgid "Date format"
+msgstr "Formát dátumu"
+
+#, fuzzy
+msgid "Dates"
+msgstr "Dátumy"
+
+#, fuzzy
+msgid "De-Interlace"
+msgstr "Odstrániť prekladanie"
+
+msgid "Decrease Font Size"
+msgstr "Zmenšiť veľkosť písma"
+
+msgid "Default"
+msgstr "Predvolené"
+
+msgid "Delete"
+msgstr "Odstrániť"
+
+#, fuzzy
+msgid "Delete Brush"
+msgstr "Odstrániť štetec"
+
+#, fuzzy
+msgid "Delete Group"
+msgstr "Odstrániť skupinu"
+
+#, fuzzy
+msgid "Delete Layer"
+msgstr "Odstrániť vrstvu"
+
+#, fuzzy
+msgid "Delete Mask"
+msgstr "Odstrániť masku"
+
+msgid "Delete Style"
+msgstr "Odstrániť štýl"
+
+#, fuzzy
+msgid "Delete Workspace"
+msgstr "Odstrániť pracovný priestor"
+
+msgid "Deleted"
+msgstr "Odstránené"
+
+#, fuzzy
+msgid "Delete…"
+msgstr "Odstrániť…"
+
+#, fuzzy
+msgid "Depth"
+msgstr "Hĺbka"
+
+#, fuzzy
+msgid "Desaturate"
+msgstr "Odstrániť sýtosť"
+
+msgid "Descending"
+msgstr "Zostupne"
+
+#, fuzzy
+msgid "Description"
+msgstr "Popis"
+
+msgid "Description:"
+msgstr "Opis:"
+
+#, fuzzy
+msgid "Deselect"
+msgstr "Zrušiť výber"
+
+#, fuzzy
+msgid "Deselect All"
+msgstr "Zrušiť celý výber"
+
+#, fuzzy
+msgid "Destination"
+msgstr "Cieľ"
+
+#, fuzzy
+msgid "Destination:"
+msgstr "Cieľ:"
+
+#, fuzzy
+msgid "Details"
+msgstr "Podrobnosti"
+
+msgid "Diagonal"
+msgstr "Diagonálne"
+
+#, fuzzy
+msgid "Diameter"
+msgstr "Priemer"
+
+#, fuzzy
+msgid "Diameter:"
+msgstr "Priemer:"
+
+msgid "Diamond"
+msgstr "Kosoštvorec"
+
+#, fuzzy
+msgid "Difference"
+msgstr "Rozdiel"
+
+#, fuzzy
+msgid "Diffuse Glow"
+msgstr "Rozptýlená žiara"
+
+#, fuzzy
+msgid "Diffusion"
+msgstr "Rozptyl"
+
+#, fuzzy
+msgid "Digits"
+msgstr "Číslice"
+
+#, fuzzy
+msgid "Dimensions"
+msgstr "Rozmery"
+
+#, fuzzy
+msgid "Direct Selection Tool"
+msgstr "Priamy výber"
+
+msgid "Direction"
+msgstr "Smer"
+
+#, fuzzy
+msgid "Direction Balance"
+msgstr "Vyváženie smerov"
+
+msgid "Direction:"
+msgstr "Smer:"
+
+msgid "Discard"
+msgstr "Zahodiť"
+
+msgid "Discord"
+msgstr "Discord"
+
+#, fuzzy
+msgid "Discretionary Ligatures"
+msgstr "Voliteľné ligatúry"
+
+#, fuzzy
+msgid "Dismiss"
+msgstr "Zavrieť"
+
+msgid "Display"
+msgstr "Zobrazenie"
+
+msgid "Display name"
+msgstr "Zobrazované meno"
+
+#, fuzzy
+msgid "Distance"
+msgstr "Vzdialenosť"
+
+#, fuzzy
+msgid "Distort"
+msgstr "Deformovať"
+
+#, fuzzy
+msgid "Distortion"
+msgstr "Skreslenie"
+
+#, fuzzy
+msgid "Distribute"
+msgstr "Rozmiestniť"
+
+#, fuzzy
+msgid "Divide"
+msgstr "Rozdeliť"
+
+#, fuzzy
+msgid "Dock Panel"
+msgstr "Ukotviť panel"
+
+msgid "Document"
+msgstr "Dokument"
+
+msgid "Document Title"
+msgstr "Názov dokumentu"
+
+msgid "Documents"
+msgstr "Dokumenty"
+
+msgid "Don't Save"
+msgstr "Neukladať"
+
+#, fuzzy
+msgid "Done"
+msgstr "Hotovo"
+
+msgid "Dot"
+msgstr "Bodka"
+
+msgid "Dots"
+msgstr "Bodky"
+
+msgid "Dotted"
+msgstr "Bodkované"
+
+#, fuzzy
+msgid "Double-click"
+msgstr "Dvojité kliknutie"
+
+msgid "Down"
+msgstr "Nadol"
+
+#, fuzzy
+msgid "Download"
+msgstr "Stiahnuť"
+
+msgid "Draft"
+msgstr "Koncept"
+
+msgid "Draw"
+msgstr "Kresliť"
+
+#, fuzzy
+msgid "Drop Shadow"
+msgstr "Vrhnutý tieň"
+
+#, fuzzy
+msgid "Drop Shadow…"
+msgstr "Vrhnutý tieň…"
+
+#, fuzzy
+msgid "Duplicate"
+msgstr "Duplikovať"
+
+#, fuzzy
+msgid "Duplicate Layer"
+msgstr "Duplikovať vrstvu"
+
+#, fuzzy
+msgid "Duplicate…"
+msgstr "Duplikovať…"
+
+#, fuzzy
+msgid "Duplication"
+msgstr "Duplikovanie"
+
+#, fuzzy
+msgid "Duration"
+msgstr "Trvanie"
+
+msgid "Dutch"
+msgstr "Holandčina"
+
+#, fuzzy
+msgid "Dynamic"
+msgstr "Dynamické"
+
+#, fuzzy
+msgid "Dynamics"
+msgstr "Dynamika"
+
+#, fuzzy
+msgid "Edge"
+msgstr "Hrana"
+
+#, fuzzy
+msgid "Edge Brightness"
+msgstr "Jas hrán"
+
+#, fuzzy
+msgid "Edge Intensity"
+msgstr "Intenzita hrán"
+
+#, fuzzy
+msgid "Edge Only"
+msgstr "Len hrany"
+
+#, fuzzy
+msgid "Edge Simplicity"
+msgstr "Jednoduchosť hrán"
+
+#, fuzzy
+msgid "Edge Thickness"
+msgstr "Hrúbka hrán"
+
+#, fuzzy
+msgid "Edge Width"
+msgstr "Šírka hrán"
+
+#, fuzzy
+msgid "Edit"
+msgstr "Upraviť"
+
+#, fuzzy
+msgid "Edit Contents"
+msgstr "Upraviť obsah"
+
+#, fuzzy
+msgid "Edit Original"
+msgstr "Upraviť originál"
+
+#, fuzzy
+msgid "Edit Toolbar"
+msgstr "Upraviť panel nástrojov"
+
+msgid "Editing"
+msgstr "Úpravy"
+
+msgid "Edit…"
+msgstr "Upraviť…"
+
+#, fuzzy
+msgid "Effect"
+msgstr "Efekt"
+
+msgid "Effects"
+msgstr "Efekty"
+
+#, fuzzy
+msgid "Elevation"
+msgstr "Výška"
+
+#, fuzzy
+msgid "Eliminate"
+msgstr "Odstrániť"
+
+#, fuzzy
+msgid "Ellipse"
+msgstr "Elipsa"
+
+#, fuzzy
+msgid "Ellipse Tool"
+msgstr "Elipsa"
+
+msgid "Ellipsis"
+msgstr "Tri bodky"
+
+msgid "Em Dash"
+msgstr "Dlhá pomlčka"
+
+msgid "Em Space"
+msgstr "Medzera em"
+
+#, fuzzy
+msgid "Embed"
+msgstr "Vložiť do dokumentu"
+
+msgid "Emboss"
+msgstr "Reliéf"
+
+msgid "En Dash"
+msgstr "Krátka pomlčka"
+
+msgid "En Space"
+msgstr "Medzera en"
+
+#, fuzzy
+msgid "Enable"
+msgstr "Povoliť"
+
+#, fuzzy
+msgid "Endpoint"
+msgstr "Koncový bod"
+
+#, fuzzy
+msgid "Enlarged"
+msgstr "Zväčšené"
+
+#, fuzzy
+msgid "Enter"
+msgstr "Enter"
+
+#, fuzzy
+msgid "Entire Font"
+msgstr "Celé písmo"
+
+msgid "Envelope DL"
+msgstr "Obálka DL"
+
+#, fuzzy
+msgid "Erase"
+msgstr "Vymazať"
+
+msgid "Eraser"
+msgstr "Guma"
+
+#, fuzzy
+msgid "Eraser Tool"
+msgstr "Guma"
+
+#, fuzzy
+msgid "Error"
+msgstr "Chyba"
+
+#, fuzzy
+msgid "Even Fields"
+msgstr "Párne polsnímky"
+
+msgid "Even pages only"
+msgstr "Iba párne strany"
+
+#, fuzzy
+msgid "Exact"
+msgstr "Presné"
+
+msgid "Example: {sample}"
+msgstr "Príklad: {sample}"
+
+#, fuzzy
+msgid "Exclusion"
+msgstr "Vylúčenie"
+
+#, fuzzy
+msgid "Exit"
+msgstr "Ukončiť"
+
+msgid "Expand"
+msgstr "Rozbaliť"
+
+msgid "Export"
+msgstr "Exportovať"
+
+#, fuzzy
+msgid "Export As"
+msgstr "Exportovať ako"
+
+#, fuzzy
+msgid "Export As…"
+msgstr "Exportovať ako…"
+
+#, fuzzy
+msgid "Export Options"
+msgstr "Možnosti exportu"
+
+msgid "Export PDF"
+msgstr "Exportovať PDF"
+
+#, fuzzy
+msgid "Export to"
+msgstr "Exportovať do"
+
+#, fuzzy
+msgid "Exported to {path}"
+msgstr "Exportované do {path}"
+
+msgid "Exported {path}"
+msgstr "Exportované do {path}"
+
+#, fuzzy
+msgid "Export…"
+msgstr "Exportovať…"
+
+#, fuzzy
+msgid "Exposure"
+msgstr "Expozícia"
+
+msgid "Expression"
+msgstr "Výraz"
+
+#, fuzzy
+msgid "Extract"
+msgstr "Extrahovať"
+
+#, fuzzy
+msgid "Eyedropper"
+msgstr "Kvapkadlo"
+
+#, fuzzy
+msgid "Eyedropper Tool"
+msgstr "Kvapkadlo"
+
+#, fuzzy
+msgid "Faded Film"
+msgstr "Vyblednutý film"
+
+#, fuzzy
+msgid "Fast"
+msgstr "Rýchle"
+
+#, fuzzy
+msgid "Favorites"
+msgstr "Obľúbené"
+
+#, fuzzy
+msgid "Feather"
+msgstr "Zmäkčenie okrajov"
+
+msgid "Field"
+msgstr "Pole"
+
+msgid "Field properties"
+msgstr "Vlastnosti poľa"
+
+msgid "Fields"
+msgstr "Polia"
+
+msgid "Fields:"
+msgstr "Polia:"
+
+msgid "File"
+msgstr "Súbor"
+
+#, fuzzy
+msgid "File Format"
+msgstr "Formát súboru"
+
+#, fuzzy
+msgid "File Handling"
+msgstr "Práca so súbormi"
+
+#, fuzzy
+msgid "File Info…"
+msgstr "Informácie o súbore…"
+
+#, fuzzy
+msgid "File Name"
+msgstr "Názov súboru"
+
+#, fuzzy
+msgid "File Size"
+msgstr "Veľkosť súboru"
+
+#, fuzzy
+msgid "Files"
+msgstr "Súbory"
+
+msgid "Fill"
+msgstr "Výplň"
+
+#, fuzzy
+msgid "Fill:"
+msgstr "Výplň:"
+
+#, fuzzy
+msgid "Filter"
+msgstr "Filter"
+
+msgid "Find"
+msgstr "Nájsť"
+
+msgid "Find and Replace"
+msgstr "Nájsť a nahradiť"
+
+msgid "Find Next"
+msgstr "Nájsť ďalšie"
+
+msgid "Find:"
+msgstr "Nájsť:"
+
+#, fuzzy
+msgid "Find…"
+msgstr "Nájsť…"
+
+#, fuzzy
+msgid "Fine Dots"
+msgstr "Jemné bodky"
+
+msgid "Finish"
+msgstr "Dokončiť"
+
+msgid "First"
+msgstr "Prvý"
+
+msgid "First commit"
+msgstr "Prvý commit"
+
+msgid "Fit"
+msgstr "Prispôsobiť"
+
+#, fuzzy
+msgid "Fit in View"
+msgstr "Prispôsobiť zobrazeniu"
+
+#, fuzzy
+msgid "Fixed"
+msgstr "Pevné"
+
+#, fuzzy
+msgid "Flash"
+msgstr "Blesk"
+
+#, fuzzy
+msgid "Flatten"
+msgstr "Zlúčiť do jednej vrstvy"
+
+#, fuzzy
+msgid "Flip"
+msgstr "Prevrátiť"
+
+msgid "Flip Horizontal"
+msgstr "Prevrátiť vodorovne"
+
+msgid "Flip Vertical"
+msgstr "Prevrátiť zvisle"
+
+msgid "Focus"
+msgstr "Sústredenie"
+
+#, fuzzy
+msgid "Folder"
+msgstr "Priečinok"
+
+msgid "Font"
+msgstr "Písmo"
+
+msgid "Font Size"
+msgstr "Veľkosť písma"
+
+#, fuzzy
+msgid "Font size"
+msgstr "Veľkosť písma"
+
+#, fuzzy
+msgid "Font Size:"
+msgstr "Veľkosť písma:"
+
+msgid "Font:"
+msgstr "Písmo:"
+
+msgid "Fonts"
+msgstr "Písma"
+
+msgid "Format"
+msgstr "Formátovať"
+
+msgid "Format:"
+msgstr "Formát:"
+
+#, fuzzy
+msgid "Fractions"
+msgstr "Zlomky"
+
+#, fuzzy
+msgid "Frame"
+msgstr "Snímka"
+
+#, fuzzy
+msgid "Free"
+msgstr "Voľné"
+
+#, fuzzy
+msgid "Free Transform"
+msgstr "Voľná transformácia"
+
+#, fuzzy
+msgid "French"
+msgstr "Francúzština"
+
+#, fuzzy
+msgid "Frequency"
+msgstr "Frekvencia"
+
+#, fuzzy
+msgid "From"
+msgstr "Od"
+
+#, fuzzy
+msgid "Frosted"
+msgstr "Matné"
+
+#, fuzzy
+msgid "Full"
+msgstr "Úplné"
+
+msgid "Full Screen"
+msgstr "Celá obrazovka"
+
+#, fuzzy
+msgid "Full Screen Mode"
+msgstr "Režim celej obrazovky"
+
+msgid "Functions"
+msgstr "Funkcie"
+
+#, fuzzy
+msgid "Gamma"
+msgstr "Gama"
+
+#, fuzzy
+msgid "Gamma Correction"
+msgstr "Korekcia gama"
+
+#, fuzzy
+msgid "Gamut Warning"
+msgstr "Upozornenie na farby mimo gamutu"
+
+#, fuzzy
+msgid "Gaussian Blur"
+msgstr "Gaussovské rozostrenie"
+
+#, fuzzy
+msgid "Gaussian Blur…"
+msgstr "Gaussovské rozostrenie…"
+
+msgid "General"
+msgstr "Všeobecné"
+
+#, fuzzy
+msgid "General…"
+msgstr "Všeobecné…"
+
+#, fuzzy
+msgid "Generate"
+msgstr "Generovať"
+
+msgid "Geometry"
+msgstr "Geometria"
+
+#, fuzzy
+msgid "German"
+msgstr "Nemčina"
+
+#, fuzzy
+msgid "GitHub"
+msgstr "GitHub"
+
+#, fuzzy
+msgid "Glass"
+msgstr "Sklo"
+
+#, fuzzy
+msgid "Global"
+msgstr "Globálne"
+
+msgid "Glow"
+msgstr "Žiara"
+
+#, fuzzy
+msgid "Glow Brightness"
+msgstr "Jas žiary"
+
+#, fuzzy
+msgid "Glow Size"
+msgstr "Veľkosť žiary"
+
+#, fuzzy
+msgid "Glyphs"
+msgstr "Glyfy"
+
+#, fuzzy
+msgid "Good"
+msgstr "Dobré"
+
+msgid "Gradient"
+msgstr "Prechod"
+
+#, fuzzy
+msgid "Gradient Tool"
+msgstr "Prechod"
+
+#, fuzzy
+msgid "Gradients"
+msgstr "Prechody"
+
+#, fuzzy
+msgid "Grain"
+msgstr "Zrno"
+
+#, fuzzy
+msgid "Grain Type"
+msgstr "Typ zrna"
+
+#, fuzzy
+msgid "Graininess"
+msgstr "Zrnitosť"
+
+#, fuzzy
+msgid "Grainy Dots"
+msgstr "Zrnité bodky"
+
+msgid "Graphic"
+msgstr "Grafika"
+
+#, fuzzy
+msgid "Graphics"
+msgstr "Grafika"
+
+#, fuzzy
+msgid "Gray"
+msgstr "Sivá"
+
+#, fuzzy
+msgid "Gray Gamma 2.2"
+msgstr "Sivá gama 2,2"
+
+msgid "Grayscale"
+msgstr "Odtiene sivej"
+
+#, fuzzy
+msgid "Green"
+msgstr "Zelená"
+
+#, fuzzy
+msgid "Grid"
+msgstr "Mriežka"
+
+#, fuzzy
+msgid "Grid Size:"
+msgstr "Veľkosť mriežky:"
+
+#, fuzzy
+msgid "Grid view"
+msgstr "Zobrazenie mriežky"
+
+#, fuzzy
+msgid "Gridline every"
+msgstr "Rozstup čiar mriežky"
+
+msgid "Group"
+msgstr "Zoskupiť"
+
+#, fuzzy
+msgid "Group with"
+msgstr "Zoskupiť s"
+
+#, fuzzy
+msgid "Groups"
+msgstr "Skupiny"
+
+#, fuzzy
+msgid "Grout Width"
+msgstr "Šírka škáry"
+
+#, fuzzy
+msgid "Guides"
+msgstr "Vodiace čiary"
+
+#, fuzzy
+msgid "Halftone Pattern"
+msgstr "Poltónový vzor"
+
+#, fuzzy
+msgid "Hand"
+msgstr "Ruka"
+
+#, fuzzy
+msgid "Hand Tool"
+msgstr "Ruka"
+
+#, fuzzy
+msgid "Hard"
+msgstr "Tvrdé"
+
+#, fuzzy
+msgid "Hard Light"
+msgstr "Tvrdé svetlo"
+
+#, fuzzy
+msgid "Hard Mix"
+msgstr "Tvrdé miešanie"
+
+msgid "Headings"
+msgstr "Nadpisy"
+
+msgid "Heart"
+msgstr "Srdce"
+
+#, fuzzy
+msgid "Height"
+msgstr "Výška"
+
+msgid "Height:"
+msgstr "Výška:"
+
+msgid "Help"
+msgstr "Pomocník"
+
+#, fuzzy
+msgid "Hexagon"
+msgstr "Šesťuholník"
+
+msgid "Hidden"
+msgstr "Skryté"
+
+msgid "Hidden text"
+msgstr "Skrytý text"
+
+#, fuzzy
+msgid "Hide"
+msgstr "Skryť"
+
+#, fuzzy
+msgid "Hide All"
+msgstr "Skryť všetko"
+
+#, fuzzy
+msgid "Hide Grid"
+msgstr "Skryť mriežku"
+
+#, fuzzy
+msgid "Hide Others"
+msgstr "Skryť ostatné"
+
+#, fuzzy
+msgid "High"
+msgstr "Vysoké"
+
+#, fuzzy
+msgid "High Pass"
+msgstr "Horná priepusť"
+
+#, fuzzy
+msgid "High Resolution"
+msgstr "Vysoké rozlíšenie"
+
+#, fuzzy
+msgid "High resolution"
+msgstr "Vysoké rozlíšenie"
+
+#, fuzzy
+msgid "Highlight Area"
+msgstr "Oblasť svetiel"
+
+#, fuzzy
+msgid "Highlights"
+msgstr "Svetlá"
+
+msgid "Hindi"
+msgstr "Hindčina"
+
+#, fuzzy
+msgid "Histogram"
+msgstr "Histogram"
+
+#, fuzzy
+msgid "History"
+msgstr "História"
+
+msgid "Hollow"
+msgstr "Dutý"
+
+msgid "Home"
+msgstr "Domov"
+
+msgid "Horizontal"
+msgstr "Vodorovne"
+
+#, fuzzy
+msgid "Horizontal scale"
+msgstr "Vodorovná mierka"
+
+#, fuzzy
+msgid "Horizontally"
+msgstr "Vodorovne"
+
+#, fuzzy
+msgid "Hue"
+msgstr "Odtieň"
+
+#, fuzzy
+msgid "Hue Shift"
+msgstr "Posun odtieňa"
+
+#, fuzzy
+msgid "Hue/Saturation…"
+msgstr "Odtieň/sýtosť…"
+
+msgid "Hyphenation"
+msgstr "Delenie slov"
+
+#, fuzzy
+msgid "Icon"
+msgstr "Ikona"
+
+#, fuzzy
+msgid "Ignore"
+msgstr "Ignorovať"
+
+msgid "Ignore All"
+msgstr "Ignorovať všetko"
+
+#, fuzzy
+msgid "Image"
+msgstr "Obrázok"
+
+#, fuzzy
+msgid "Image Size"
+msgstr "Veľkosť obrázka"
+
+#, fuzzy
+msgid "Images"
+msgstr "Obrázky"
+
+#, fuzzy
+msgid "Import"
+msgstr "Importovať"
+
+msgid "Import…"
+msgstr "Importovať…"
+
+msgid "Inches"
+msgstr "Palce"
+
+msgid "Increase Font Size"
+msgstr "Zväčšiť veľkosť písma"
+
+msgid "Index"
+msgstr "Register"
+
+msgid "Inflate"
+msgstr "Nafúknuť"
+
+msgid "Info"
+msgstr "Informácie"
+
+#, fuzzy
+msgid "Inner Glow…"
+msgstr "Vnútorná žiara…"
+
+#, fuzzy
+msgid "Input:"
+msgstr "Vstup:"
+
+msgid "Insert"
+msgstr "Vložiť"
+
+#, fuzzy
+msgid "Inside"
+msgstr "Vnútri"
+
+msgid "Inspect Document"
+msgstr "Skontrolovať dokument"
+
+#, fuzzy
+msgid "Install Plug-in"
+msgstr "Nainštalovať doplnok"
+
+#, fuzzy
+msgid "Install Plug-in…"
+msgstr "Nainštalovať doplnok…"
+
+#, fuzzy
+msgid "Intensity"
+msgstr "Intenzita"
+
+msgid "Interface"
+msgstr "Rozhranie"
+
+#, fuzzy
+msgid "Interface Language"
+msgstr "Jazyk rozhrania"
+
+msgid "Interface language"
+msgstr "Jazyk rozhrania"
+
+msgid "Interface Theme"
+msgstr "Motív rozhrania"
+
+#, fuzzy
+msgid "Interlaced"
+msgstr "Prekladané"
+
+#, fuzzy
+msgid "Interpolation"
+msgstr "Interpolácia"
+
+#, fuzzy
+msgid "Intersect"
+msgstr "Prienik"
+
+msgid "Intersection"
+msgstr "Prienik"
+
+#, fuzzy
+msgid "Invert"
+msgstr "Invertovať"
+
+#, fuzzy
+msgid "Invert Mask"
+msgstr "Invertovať masku"
+
+#, fuzzy
+msgid "Isolate"
+msgstr "Izolovať"
+
+msgid "Italian"
+msgstr "Taliančina"
+
+msgid "Italic"
+msgstr "Kurzíva"
+
+msgid "Japanese"
+msgstr "Japončina"
+
+#, fuzzy
+msgid "Join"
+msgstr "Spojiť"
+
+#, fuzzy
+msgid "Join our Discord"
+msgstr "Pridajte sa k nám na Discorde"
+
+#, fuzzy
+msgid "Join the ArtCraft Discord"
+msgstr "Pridajte sa na Discord ArtCraft"
+
+#, fuzzy
+msgid "Join the ArtCraft Discord…"
+msgstr "Pridajte sa na Discord ArtCraft…"
+
+#, fuzzy
+msgid "Join us on Discord"
+msgstr "Pridajte sa k nám na Discorde"
+
+#, fuzzy
+msgid "just now"
+msgstr "práve teraz"
+
+msgid "Justification"
+msgstr "Zarovnanie do bloku"
+
+msgid "Justify"
+msgstr "Zarovnať do bloku"
+
+#, fuzzy
+msgid "Keep:"
+msgstr "Ponechať:"
+
+#, fuzzy
+msgid "Kerning"
+msgstr "Vyrovnávanie párov znakov"
+
+#, fuzzy
+msgid "Keyboard Shortcuts"
+msgstr "Klávesové skratky"
+
+#, fuzzy
+msgid "Keyboard Shortcuts…"
+msgstr "Klávesové skratky…"
+
+msgid "Keywords"
+msgstr "Kľúčové slová"
+
+#, fuzzy
+msgid "Kind"
+msgstr "Druh"
+
+msgid "Korean"
+msgstr "Kórejčina"
+
+#, fuzzy
+msgid "Lab"
+msgstr "Lab"
+
+#, fuzzy
+msgid "Label"
+msgstr "Štítok"
+
+msgid "Labels"
+msgstr "Štítky"
+
+msgid "Landscape"
+msgstr "Na šírku"
+
+msgid "Language"
+msgstr "Jazyk"
+
+#, fuzzy
+msgid "Language Options"
+msgstr "Možnosti jazyka"
+
+#, fuzzy
+msgid "Language:"
+msgstr "Jazyk:"
+
+msgid "Large"
+msgstr "Veľké"
+
+msgid "Lasso"
+msgstr "Laso"
+
+#, fuzzy
+msgid "Lasso Tool"
+msgstr "Laso"
+
+msgid "Last"
+msgstr "Posledný"
+
+msgid "Last commit"
+msgstr "Posledný commit"
+
+#, fuzzy
+msgid "Later"
+msgstr "Neskôr"
+
+#, fuzzy
+msgid "Layer"
+msgstr "Vrstva"
+
+#, fuzzy
+msgid "Layers"
+msgstr "Vrstvy"
+
+msgid "Layout"
+msgstr "Rozloženie"
+
+#, fuzzy
+msgid "Layout:"
+msgstr "Rozloženie:"
+
+#, fuzzy
+msgid "Leading"
+msgstr "Riadkovanie"
+
+msgid "Left"
+msgstr "Vľavo"
+
+#, fuzzy
+msgid "Left Diagonal"
+msgstr "Ľavá uhlopriečka"
+
+#, fuzzy
+msgid "Left to Right"
+msgstr "Zľava doprava"
+
+msgid "Left:"
+msgstr "Vľavo:"
+
+#, fuzzy
+msgid "Legal"
+msgstr "Legal"
+
+#, fuzzy
+msgid "Length"
+msgstr "Dĺžka"
+
+#, fuzzy
+msgid "Length:"
+msgstr "Dĺžka:"
+
+#, fuzzy
+msgid "Lens Flare"
+msgstr "Odlesk objektívu"
+
+#, fuzzy
+msgid "Less"
+msgstr "Menej"
+
+msgid "Letter"
+msgstr "Písmeno"
+
+#, fuzzy
+msgid "Level"
+msgstr "Úroveň"
+
+msgid "Level 1"
+msgstr "Úroveň 1"
+
+msgid "Level 2"
+msgstr "Úroveň 2"
+
+msgid "Level 3"
+msgstr "Úroveň 3"
+
+msgid "Level 4"
+msgstr "Úroveň 4"
+
+#, fuzzy
+msgid "Levels"
+msgstr "Úrovne"
+
+#, fuzzy
+msgid "Levels…"
+msgstr "Úrovne…"
+
+#, fuzzy
+msgid "Libraries"
+msgstr "Knižnice"
+
+#, fuzzy
+msgid "Library"
+msgstr "Knižnica"
+
+msgid "Light"
+msgstr "Svetlé"
+
+#, fuzzy
+msgid "Light Blue"
+msgstr "Svetlomodrá"
+
+#, fuzzy
+msgid "Light Direction"
+msgstr "Smer svetla"
+
+#, fuzzy
+msgid "Light Gray"
+msgstr "Svetlosivá"
+
+#, fuzzy
+msgid "Light gray"
+msgstr "Svetlosivá"
+
+#, fuzzy
+msgid "Light Intensity"
+msgstr "Intenzita svetla"
+
+#, fuzzy
+msgid "Light Theme"
+msgstr "Svetlá téma"
+
+#, fuzzy
+msgid "Light Type"
+msgstr "Typ svetla"
+
+#, fuzzy
+msgid "Lighten"
+msgstr "Zosvetliť"
+
+#, fuzzy
+msgid "Lighter Color"
+msgstr "Svetlejšia farba"
+
+#, fuzzy
+msgid "Lighting"
+msgstr "Osvetlenie"
+
+#, fuzzy
+msgid "Lighting Effects"
+msgstr "Svetelné efekty"
+
+#, fuzzy
+msgid "Lightness"
+msgstr "Svetlosť"
+
+msgid "Line"
+msgstr "Riadok"
+
+msgid "Line delta"
+msgstr "Rozdiel riadkov"
+
+msgid "Line spacing"
+msgstr "Riadkovanie"
+
+msgid "Linear"
+msgstr "Lineárne"
+
+#, fuzzy
+msgid "Linear Burn"
+msgstr "Lineárne stmavenie"
+
+#, fuzzy
+msgid "Linear Gradient"
+msgstr "Lineárny prechod"
+
+#, fuzzy
+msgid "Linear Light"
+msgstr "Lineárne svetlo"
+
+msgid "Lines"
+msgstr "Riadky"
+
+msgid "Lines +/−"
+msgstr "Riadky +/−"
+
+msgid "Lines added"
+msgstr "Pridané riadky"
+
+msgid "Lines deleted"
+msgstr "Odstránené riadky"
+
+msgid "Link"
+msgstr "Prepojenie"
+
+msgid "Links"
+msgstr "Prepojenia"
+
+msgid "List"
+msgstr "Zoznam"
+
+#, fuzzy
+msgid "List View"
+msgstr "Zobrazenie zoznamu"
+
+#, fuzzy
+msgid "List view"
+msgstr "Zobrazenie zoznamu"
+
+msgid "Location"
+msgstr "Umiestnenie"
+
+#, fuzzy
+msgid "Location:"
+msgstr "Umiestnenie:"
+
+#, fuzzy
+msgid "Lock"
+msgstr "Uzamknúť"
+
+#, fuzzy
+msgid "Lock Guides"
+msgstr "Uzamknúť vodiace čiary"
+
+#, fuzzy
+msgid "Lock Slices"
+msgstr "Uzamknúť výrezy"
+
+#, fuzzy
+msgid "Locked"
+msgstr "Uzamknuté"
+
+#, fuzzy
+msgid "Long Lines"
+msgstr "Dlhé čiary"
+
+#, fuzzy
+msgid "Long Strokes"
+msgstr "Dlhé ťahy"
+
+#, fuzzy
+msgid "Low"
+msgstr "Nízke"
+
+msgid "lowercase"
+msgstr "Malé písmená"
+
+#, fuzzy
+msgid "Luminance"
+msgstr "Luminancia"
+
+#, fuzzy
+msgid "Luminosity"
+msgstr "Svetelnosť"
+
+#, fuzzy
+msgid "Magenta"
+msgstr "Purpurová"
+
+#, fuzzy
+msgid "Magic Wand Tool"
+msgstr "Čarovná palička"
+
+#, fuzzy
+msgid "Magnification"
+msgstr "Zväčšenie"
+
+msgid "Margins"
+msgstr "Okraje"
+
+#, fuzzy
+msgid "Mask"
+msgstr "Maska"
+
+#, fuzzy
+msgid "Masks"
+msgstr "Masky"
+
+#, fuzzy
+msgid "Matte"
+msgstr "Podklad"
+
+#, fuzzy
+msgid "Maximize"
+msgstr "Maximalizovať"
+
+msgid "Maximum"
+msgstr "Maximum"
+
+#, fuzzy
+msgid "Measure"
+msgstr "Merať"
+
+#, fuzzy
+msgid "Median"
+msgstr "Medián"
+
+msgid "Medium"
+msgstr "Stredné"
+
+#, fuzzy
+msgid "Medium Dots"
+msgstr "Stredné bodky"
+
+#, fuzzy
+msgid "Medium Gray"
+msgstr "Stredne sivá"
+
+#, fuzzy
+msgid "Medium Lines"
+msgstr "Stredné čiary"
+
+msgid "Merge"
+msgstr "Zlúčiť"
+
+msgid "Merge Cells"
+msgstr "Zlúčiť bunky"
+
+#, fuzzy
+msgid "Merge Layers"
+msgstr "Zlúčiť vrstvy"
+
+msgid "Merged PRs"
+msgstr "Zlúčené PR"
+
+#, fuzzy
+msgid "Mesh"
+msgstr "Sieť"
+
+#, fuzzy
+msgid "Message:"
+msgstr "Správa:"
+
+#, fuzzy
+msgid "Metadata"
+msgstr "Metaúdaje"
+
+#, fuzzy
+msgid "Method"
+msgstr "Metóda"
+
+#, fuzzy
+msgid "Method:"
+msgstr "Metóda:"
+
+#, fuzzy
+msgid "Mezzotint"
+msgstr "Mezzotinta"
+
+#, fuzzy
+msgid "Mezzotint…"
+msgstr "Mezzotinta…"
+
+msgid "Middle"
+msgstr "Stred"
+
+#, fuzzy
+msgid "Midpoint"
+msgstr "Stredový bod"
+
+#, fuzzy
+msgid "Midtones"
+msgstr "Stredné tóny"
+
+msgid "Millimeters"
+msgstr "Milimetre"
+
+#, fuzzy
+msgid "Minimize"
+msgstr "Minimalizovať"
+
+msgid "Minimum"
+msgstr "Minimum"
+
+#, fuzzy
+msgid "Mirror"
+msgstr "Zrkadliť"
+
+#, fuzzy
+msgid "Missing"
+msgstr "Chýba"
+
+#, fuzzy
+msgid "Mobile"
+msgstr "Mobilné"
+
+#, fuzzy
+msgid "Mode"
+msgstr "Režim"
+
+#, fuzzy
+msgid "Mode:"
+msgstr "Režim:"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Models"
+msgstr "Modely"
+
+#, fuzzy
+msgid "Modern"
+msgstr "Moderné"
+
+#, fuzzy
+msgid "Modified"
+msgstr "Upravené"
+
+#, fuzzy
+msgid "Modify"
+msgstr "Upraviť"
+
+#, fuzzy
+msgid "Monitor RGB"
+msgstr "RGB monitora"
+
+#, fuzzy
+msgid "Mono"
+msgstr "Mono"
+
+#, fuzzy
+msgid "Monochrome"
+msgstr "Monochromatické"
+
+#, fuzzy
+msgid "More"
+msgstr "Viac"
+
+#, fuzzy
+msgid "Mosaic"
+msgstr "Mozaika"
+
+#, fuzzy
+msgid "Mosaic Tiles"
+msgstr "Mozaikové dlaždice"
+
+#, fuzzy
+msgid "Motion"
+msgstr "Pohyb"
+
+#, fuzzy
+msgid "Move"
+msgstr "Presunúť"
+
+msgid "Move Down"
+msgstr "Posunúť nadol"
+
+#, fuzzy
+msgid "Move Panel"
+msgstr "Presunúť panel"
+
+msgid "Move Up"
+msgstr "Posunúť nahor"
+
+#, fuzzy
+msgid "Multiply"
+msgstr "Násobiť"
+
+msgid "Name"
+msgstr "Meno"
+
+msgid "Name (A–Z)"
+msgstr "Meno (A – Z)"
+
+msgid "Name:"
+msgstr "Názov:"
+
+msgid "Navigation"
+msgstr "Navigácia"
+
+#, fuzzy
+msgid "Navigator"
+msgstr "Navigátor"
+
+#, fuzzy
+msgid "Neon Glow"
+msgstr "Neónová žiara"
+
+#, fuzzy
+msgid "Never"
+msgstr "Nikdy"
+
+msgid "New"
+msgstr "Nový"
+
+msgid "New Document"
+msgstr "Nový dokument"
+
+msgid "New document"
+msgstr "Nový dokument"
+
+msgid "New from Template"
+msgstr "Nový zo šablóny"
+
+msgid "New Group"
+msgstr "Nová skupina"
+
+#, fuzzy
+msgid "New Guide"
+msgstr "Nová vodiaca čiara"
+
+#, fuzzy
+msgid "New Layer"
+msgstr "Nová vrstva"
+
+#, fuzzy
+msgid "New Layer…"
+msgstr "Nová vrstva…"
+
+msgid "New Style…"
+msgstr "Nový štýl…"
+
+#, fuzzy
+msgid "New Swatch…"
+msgstr "Nová vzorka…"
+
+msgid "New Window"
+msgstr "Nové okno"
+
+#, fuzzy
+msgid "New Workspace"
+msgstr "Nový pracovný priestor"
+
+#, fuzzy
+msgid "New Workspace…"
+msgstr "Nový pracovný priestor…"
+
+msgid "New…"
+msgstr "Nový…"
+
+msgid "Next"
+msgstr "Ďalší"
+
+#, fuzzy
+msgid "Next Appearance Mode"
+msgstr "Ďalší režim vzhľadu"
+
+msgid "Next Change"
+msgstr "Ďalšia zmena"
+
+msgid "Next Page"
+msgstr "Ďalšia strana"
+
+#, fuzzy
+msgid "Next page"
+msgstr "Ďalšia strana"
+
+msgid "No"
+msgstr "Nie"
+
+msgid "No Color"
+msgstr "Bez farby"
+
+#, fuzzy
+msgid "No Dither"
+msgstr "Bez rozptylu farieb"
+
+#, fuzzy
+msgid "No Document"
+msgstr "Žiadny dokument"
+
+#, fuzzy
+msgid "No document"
+msgstr "Žiadny dokument"
+
+#, fuzzy
+msgid "No document open"
+msgstr "Nie je otvorený žiadny dokument"
+
+msgid "No limit"
+msgstr "Bez obmedzenia"
+
+#, fuzzy
+msgid "No matches."
+msgstr "Žiadne zhody."
+
+#, fuzzy
+msgid "No matching commands"
+msgstr "Žiadne zodpovedajúce príkazy"
+
+#, fuzzy
+msgid "No recent files"
+msgstr "Žiadne nedávne súbory"
+
+#, fuzzy
+msgid "No results"
+msgstr "Žiadne výsledky"
+
+#, fuzzy
+msgid "No Selection"
+msgstr "Žiadny výber"
+
+#, fuzzy
+msgid "No selection"
+msgstr "Žiadny výber"
+
+#, fuzzy
+msgid "Noise"
+msgstr "Šum"
+
+msgid "Nonbreaking Space"
+msgstr "Nedeliteľná medzera"
+
+msgid "None"
+msgstr "Žiadne"
+
+msgid "Normal"
+msgstr "Normálne"
+
+#, fuzzy
+msgid "Not available"
+msgstr "Nedostupné"
+
+#, fuzzy
+msgid "NTSC Colors"
+msgstr "Farby NTSC"
+
+msgid "Number"
+msgstr "Číslo"
+
+msgid "Object"
+msgstr "Objekt"
+
+#, fuzzy
+msgid "Octagon"
+msgstr "Osemuholník"
+
+#, fuzzy
+msgid "Odd Fields"
+msgstr "Nepárne polsnímky"
+
+msgid "Odd pages only"
+msgstr "Len nepárne strany"
+
+msgid "Off"
+msgstr "Vypnuté"
+
+#, fuzzy
+msgid "Offline"
+msgstr "Offline"
+
+#, fuzzy
+msgid "Offset"
+msgstr "Posun"
+
+#, fuzzy
+msgid "Offset:"
+msgstr "Posun:"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Omit"
+msgstr "Vynechať"
+
+msgid "On"
+msgstr "Zapnuté"
+
+#, fuzzy
+msgid "Only Web Colors"
+msgstr "Iba webové farby"
+
+#, fuzzy
+msgid "Opacity"
+msgstr "Krytie"
+
+#, fuzzy
+msgid "Opacity:"
+msgstr "Krytie:"
+
+msgid "Open"
+msgstr "Otvoriť"
+
+#, fuzzy
+msgid "Open link"
+msgstr "Otvoriť odkaz"
+
+#, fuzzy
+msgid "Open Recent"
+msgstr "Otvoriť nedávne"
+
+#, fuzzy
+msgid "OpenType"
+msgstr "OpenType"
+
+#, fuzzy
+msgid "Open…"
+msgstr "Otvoriť…"
+
+#, fuzzy
+msgid "Optimized"
+msgstr "Optimalizované"
+
+msgid "Options"
+msgstr "Možnosti"
+
+msgid "Options…"
+msgstr "Možnosti…"
+
+#, fuzzy
+msgid "Orange"
+msgstr "Oranžová"
+
+#, fuzzy
+msgid "Ordinals"
+msgstr "Radové číslovky"
+
+msgid "Orientation"
+msgstr "Orientácia"
+
+#, fuzzy
+msgid "Orientation:"
+msgstr "Orientácia:"
+
+#, fuzzy
+msgid "Original"
+msgstr "Originál"
+
+msgid "Other"
+msgstr "Iné"
+
+#, fuzzy
+msgid "Outer Glow…"
+msgstr "Vonkajšia žiara…"
+
+msgid "Outline"
+msgstr "Osnova"
+
+#, fuzzy
+msgid "Output"
+msgstr "Výstup"
+
+#, fuzzy
+msgid "Output:"
+msgstr "Výstup:"
+
+#, fuzzy
+msgid "Outside"
+msgstr "Vonku"
+
+msgid "Oval"
+msgstr "Ovál"
+
+#, fuzzy
+msgid "Overlap:"
+msgstr "Prekrytie:"
+
+#, fuzzy
+msgid "Overlay"
+msgstr "Prekrytie"
+
+#, fuzzy
+msgid "Package…"
+msgstr "Vytvoriť balík…"
+
+msgid "Page"
+msgstr "Strana"
+
+msgid "Page {page} of {pages}"
+msgstr "Strana {page} z {pages}"
+
+msgid "Pages"
+msgstr "Strany"
+
+#, fuzzy
+msgid "Painting"
+msgstr "Maľovanie"
+
+#, fuzzy
+msgid "Panel"
+msgstr "Panel"
+
+#, fuzzy
+msgid "Panel menu"
+msgstr "Ponuka panela"
+
+#, fuzzy
+msgid "Panel Options…"
+msgstr "Možnosti panela…"
+
+#, fuzzy
+msgid "Panels"
+msgstr "Panely"
+
+msgid "Paper"
+msgstr "Papier"
+
+msgid "Paragraph"
+msgstr "Odsek"
+
+#, fuzzy
+msgid "Paragraph Styles"
+msgstr "Štýly odsekov"
+
+msgid "Password"
+msgstr "Heslo"
+
+msgid "Paste"
+msgstr "Prilepiť"
+
+msgid "Paste Special"
+msgstr "Prilepiť špeciálne"
+
+#, fuzzy
+msgid "Patchwork"
+msgstr "Záplaty"
+
+msgid "Path"
+msgstr "Cesta"
+
+#, fuzzy
+msgid "Path:"
+msgstr "Cesta:"
+
+#, fuzzy
+msgid "Paths"
+msgstr "Cesty"
+
+#, fuzzy
+msgid "Pattern"
+msgstr "Vzor"
+
+#, fuzzy
+msgid "Pattern Type"
+msgstr "Typ vzoru"
+
+msgid "Pause"
+msgstr "Pozastaviť"
+
+msgid "Pen"
+msgstr "Pero"
+
+#, fuzzy
+msgid "Pen Tool"
+msgstr "Pero"
+
+msgid "Pencil"
+msgstr "Ceruzka"
+
+#, fuzzy
+msgid "Pencil Tool"
+msgstr "Ceruzka"
+
+#, fuzzy
+msgid "Pentagon"
+msgstr "Päťuholník"
+
+#, fuzzy
+msgid "Percent"
+msgstr "Percentá"
+
+#, fuzzy
+msgid "Percentage"
+msgstr "Percentuálny podiel"
+
+#, fuzzy
+msgid "Performance"
+msgstr "Výkon"
+
+#, fuzzy
+msgid "Perimeter"
+msgstr "Obvod"
+
+#, fuzzy
+msgid "Perspective"
+msgstr "Perspektíva"
+
+#, fuzzy
+msgid "Photo"
+msgstr "Fotografia"
+
+#, fuzzy
+msgid "Photocopy"
+msgstr "Fotokópia"
+
+msgid "Picas"
+msgstr "Pica (12 bodov)"
+
+#, fuzzy
+msgid "Pin Light"
+msgstr "Bodové svetlo"
+
+#, fuzzy
+msgid "Pink"
+msgstr "Ružová"
+
+#, fuzzy
+msgid "Pixel"
+msgstr "Pixel"
+
+#, fuzzy
+msgid "Pixelate"
+msgstr "Pixelizovať"
+
+#, fuzzy
+msgid "Pixels"
+msgstr "Pixely"
+
+msgid "Play"
+msgstr "Prehrať"
+
+#, fuzzy
+msgid "Plug-ins"
+msgstr "Doplnky"
+
+#, fuzzy
+msgid "Point"
+msgstr "Bod"
+
+#, fuzzy
+msgid "Pointillize"
+msgstr "Pointilizmus"
+
+#, fuzzy
+msgid "Pointillize…"
+msgstr "Pointilizmus…"
+
+msgid "Points"
+msgstr "Body"
+
+#, fuzzy
+msgid "Polygon"
+msgstr "Mnohouholník"
+
+#, fuzzy
+msgid "Polygon Tool"
+msgstr "Mnohouholník"
+
+#, fuzzy
+msgid "Polyline"
+msgstr "Lomená čiara"
+
+msgid "Portrait"
+msgstr "Na výšku"
+
+#, fuzzy
+msgid "Portuguese"
+msgstr "Portugalčina"
+
+msgid "Position"
+msgstr "Pozícia"
+
+msgid "Position:"
+msgstr "Pozícia:"
+
+#, fuzzy
+msgid "Postcard"
+msgstr "Pohľadnica"
+
+#, fuzzy
+msgid "Poster"
+msgstr "Plagát"
+
+#, fuzzy
+msgid "Poster Edges"
+msgstr "Plagátové hrany"
+
+#, fuzzy
+msgid "Posterization"
+msgstr "Posterizácia"
+
+#, fuzzy
+msgid "Posterize"
+msgstr "Posterizovať"
+
+#, fuzzy
+msgid "Preferences"
+msgstr "Predvoľby"
+
+#, fuzzy
+msgid "Preferences…"
+msgstr "Predvoľby…"
+
+#, fuzzy
+msgid "Prefix"
+msgstr "Predpona"
+
+#, fuzzy
+msgid "Preserve"
+msgstr "Zachovať"
+
+#, fuzzy
+msgid "Preserve Luminosity"
+msgstr "Zachovať svetelnosť"
+
+#, fuzzy
+msgid "Preset"
+msgstr "Prednastavenie"
+
+#, fuzzy
+msgid "Preset Manager"
+msgstr "Správca prednastavení"
+
+#, fuzzy
+msgid "Preset:"
+msgstr "Prednastavenie:"
+
+msgid "Presets"
+msgstr "Predvoľby"
+
+#, fuzzy
+msgid "Presets:"
+msgstr "Prednastavenia:"
+
+#, fuzzy
+msgid "Press keys…"
+msgstr "Stlačte klávesy…"
+
+#, fuzzy
+msgid "Pressure"
+msgstr "Tlak"
+
+msgid "Preview"
+msgstr "Ukážka"
+
+msgid "Previous"
+msgstr "Predchádzajúci"
+
+msgid "Previous Change"
+msgstr "Predchádzajúca zmena"
+
+msgid "Previous Page"
+msgstr "Predchádzajúca strana"
+
+#, fuzzy
+msgid "Previous page"
+msgstr "Predchádzajúca strana"
+
+msgid "Print"
+msgstr "Tlačiť"
+
+msgid "Printer"
+msgstr "Tlačiareň"
+
+#, fuzzy
+msgid "Printer:"
+msgstr "Tlačiareň:"
+
+msgid "Printing"
+msgstr "Tlač"
+
+#, fuzzy
+msgid "Print…"
+msgstr "Tlačiť…"
+
+#, fuzzy
+msgid "Profile"
+msgstr "Profil"
+
+#, fuzzy
+msgid "Progressive"
+msgstr "Progresívne"
+
+#, fuzzy
+msgid "Proof Setup"
+msgstr "Nastavenie náhľadu tlače"
+
+msgid "Properties"
+msgstr "Vlastnosti"
+
+msgid "Protect"
+msgstr "Chrániť"
+
+msgid "PRs"
+msgstr "PR"
+
+#, fuzzy
+msgid "Public Domain"
+msgstr "Voľné dielo"
+
+#, fuzzy
+msgid "Punctuation"
+msgstr "Interpunkcia"
+
+#, fuzzy
+msgid "Purple"
+msgstr "Fialová"
+
+msgid "Pyramid"
+msgstr "Pyramída"
+
+#, fuzzy
+msgid "Quality"
+msgstr "Kvalita"
+
+#, fuzzy
+msgid "Quick Actions"
+msgstr "Rýchle akcie"
+
+msgid "Radial"
+msgstr "Radiálny"
+
+#, fuzzy
+msgid "Radial Blur"
+msgstr "Radiálne rozostrenie"
+
+#, fuzzy
+msgid "Radial Blur…"
+msgstr "Radiálne rozostrenie…"
+
+#, fuzzy
+msgid "Radial Gradient"
+msgstr "Radiálny prechod"
+
+#, fuzzy
+msgid "Radius"
+msgstr "Polomer"
+
+#, fuzzy
+msgid "Radius:"
+msgstr "Polomer:"
+
+#, fuzzy
+msgid "Random"
+msgstr "Náhodné"
+
+#, fuzzy
+msgid "Range"
+msgstr "Rozsah"
+
+#, fuzzy
+msgid "Range:"
+msgstr "Rozsah:"
+
+#, fuzzy
+msgid "Rasterize"
+msgstr "Rasterizovať"
+
+#, fuzzy
+msgid "Ratio"
+msgstr "Pomer"
+
+#, fuzzy
+msgid "Rays"
+msgstr "Lúče"
+
+#, fuzzy
+msgid "Ready"
+msgstr "Pripravené"
+
+msgid "Real name"
+msgstr "Skutočné meno"
+
+msgid "Recent"
+msgstr "Nedávne"
+
+msgid "Recent Colors"
+msgstr "Nedávne farby"
+
+#, fuzzy
+msgid "Recent Files"
+msgstr "Nedávne súbory"
+
+msgid "Recover"
+msgstr "Obnoviť"
+
+msgid "Rectangle"
+msgstr "Obdĺžnik"
+
+#, fuzzy
+msgid "Rectangle Tool"
+msgstr "Obdĺžnik"
+
+msgid "Rectangular"
+msgstr "Obdĺžnikový"
+
+#, fuzzy
+msgid "Red"
+msgstr "Červená"
+
+msgid "Redo"
+msgstr "Znova"
+
+#, fuzzy
+msgid "Reduce Noise"
+msgstr "Potlačiť šum"
+
+#, fuzzy
+msgid "Refine"
+msgstr "Spresniť"
+
+#, fuzzy
+msgid "Reflected"
+msgstr "Zrkadlený"
+
+msgid "Refresh"
+msgstr "Obnoviť"
+
+#, fuzzy
+msgid "Regular"
+msgstr "Normálne"
+
+#, fuzzy
+msgid "Relative"
+msgstr "Relatívne"
+
+#, fuzzy
+msgid "Relative Colorimetric"
+msgstr "Relatívny kolorimetrický"
+
+msgid "Relaxed"
+msgstr "Voľné"
+
+#, fuzzy
+msgid "Relief"
+msgstr "Reliéf"
+
+#, fuzzy
+msgid "Reload"
+msgstr "Znova načítať"
+
+msgid "Remove"
+msgstr "Odstrániť"
+
+msgid "Remove Background"
+msgstr "Odstrániť pozadie"
+
+#, fuzzy
+msgid "Remove from favorites"
+msgstr "Odstrániť z obľúbených"
+
+msgid "Rename"
+msgstr "Premenovať"
+
+#, fuzzy
+msgid "Rename Group…"
+msgstr "Premenovať skupinu…"
+
+msgid "Rename Style"
+msgstr "Premenovať štýl"
+
+msgid "Rename…"
+msgstr "Premenovať…"
+
+msgid "Repeat"
+msgstr "Opakovať"
+
+msgid "Replace"
+msgstr "Nahradiť"
+
+msgid "Replace:"
+msgstr "Nahradiť:"
+
+msgid "Reply"
+msgstr "Odpovedať"
+
+msgid "Report"
+msgstr "Správa"
+
+#, fuzzy
+msgid "Report an Issue…"
+msgstr "Nahlásiť problém…"
+
+#, fuzzy
+msgid "Reselect"
+msgstr "Znova vybrať"
+
+msgid "Reset"
+msgstr "Obnoviť"
+
+#, fuzzy
+msgid "Reset Preferences"
+msgstr "Obnoviť predvoľby"
+
+msgid "Reset…"
+msgstr "Obnoviť…"
+
+#, fuzzy
+msgid "Resize panel window"
+msgstr "Zmeniť veľkosť okna panela"
+
+#, fuzzy
+msgid "Resize panels"
+msgstr "Zmeniť veľkosť panelov"
+
+#, fuzzy
+msgid "Resolution"
+msgstr "Rozlíšenie"
+
+#, fuzzy
+msgid "Resolution:"
+msgstr "Rozlíšenie:"
+
+msgid "Restore"
+msgstr "Obnoviť"
+
+msgid "Result"
+msgstr "Výsledok"
+
+#, fuzzy
+msgid "Resume"
+msgstr "Pokračovať"
+
+#, fuzzy
+msgid "Reveal in Finder"
+msgstr "Zobraziť vo Finderi"
+
+#, fuzzy
+msgid "Reverse"
+msgstr "Obrátiť"
+
+msgid "Reverse the order"
+msgstr "Obrátiť poradie"
+
+#, fuzzy
+msgid "Revert"
+msgstr "Vrátiť do pôvodného stavu"
+
+msgid "Review"
+msgstr "Revízia"
+
+#, fuzzy
+msgid "RGB"
+msgstr "RGB"
+
+#, fuzzy
+msgid "RGB Color"
+msgstr "Farby RGB"
+
+#, fuzzy
+msgid "RGB:"
+msgstr "RGB:"
+
+msgid "Right"
+msgstr "Vpravo"
+
+#, fuzzy
+msgid "Right Diagonal"
+msgstr "Pravá uhlopriečka"
+
+msgid "Right:"
+msgstr "Vpravo:"
+
+msgid "Rotate"
+msgstr "Otočiť"
+
+#, fuzzy
+msgid "Rotate:"
+msgstr "Otočiť:"
+
+msgid "Rotation"
+msgstr "Otočenie"
+
+msgid "Rotation:"
+msgstr "Otočenie:"
+
+msgid "Rounded Rectangle"
+msgstr "Zaoblený obdĺžnik"
+
+#, fuzzy
+msgid "Roundness"
+msgstr "Zaoblenie"
+
+#, fuzzy
+msgid "Roundness:"
+msgstr "Zaoblenie:"
+
+#, fuzzy
+msgid "Rows"
+msgstr "Riadky"
+
+msgid "Ruler"
+msgstr "Pravítko"
+
+#, fuzzy
+msgid "Rulers"
+msgstr "Pravítka"
+
+#, fuzzy
+msgid "Rulers & Grids"
+msgstr "Pravítka a mriežky"
+
+msgid "Russian"
+msgstr "Ruština"
+
+#, fuzzy
+msgid "Sample Size"
+msgstr "Veľkosť vzorky"
+
+#, fuzzy
+msgid "Sandstone"
+msgstr "Pieskovec"
+
+#, fuzzy
+msgid "Saturation"
+msgstr "Sýtosť"
+
+msgid "Save"
+msgstr "Uložiť"
+
+#, fuzzy
+msgid "Save a Copy"
+msgstr "Uložiť kópiu"
+
+#, fuzzy
+msgid "Save a Copy…"
+msgstr "Uložiť kópiu…"
+
+msgid "Save As"
+msgstr "Uložiť ako"
+
+#, fuzzy
+msgid "Save as PDF"
+msgstr "Uložiť ako PDF"
+
+msgid "Save as Template"
+msgstr "Uložiť ako šablónu"
+
+#, fuzzy
+msgid "Save as Template…"
+msgstr "Uložiť ako šablónu…"
+
+#, fuzzy
+msgid "Save As…"
+msgstr "Uložiť ako…"
+
+#, fuzzy
+msgid "Save Preset…"
+msgstr "Uložiť prednastavenie…"
+
+#, fuzzy
+msgid "Save Selection"
+msgstr "Uložiť výber"
+
+#, fuzzy
+msgid "Save Selection…"
+msgstr "Uložiť výber…"
+
+msgid "Saved"
+msgstr "Uložené"
+
+#, fuzzy
+msgid "Save…"
+msgstr "Uložiť…"
+
+msgid "Scale"
+msgstr "Mierka"
+
+#, fuzzy
+msgid "Scale:"
+msgstr "Mierka:"
+
+#, fuzzy
+msgid "Scaling"
+msgstr "Zmena mierky"
+
+#, fuzzy
+msgid "Scratch Disks"
+msgstr "Pracovné disky"
+
+#, fuzzy
+msgid "Scratch Disks…"
+msgstr "Pracovné disky…"
+
+#, fuzzy
+msgid "Screen"
+msgstr "Závoj"
+
+#, fuzzy
+msgid "Screen Mode"
+msgstr "Režim obrazovky"
+
+msgid "Scripts"
+msgstr "Indexy"
+
+msgid "Search"
+msgstr "Hľadať"
+
+#, fuzzy
+msgid "Security"
+msgstr "Zabezpečenie"
+
+#, fuzzy
+msgid "Segments"
+msgstr "Segmenty"
+
+msgid "Select"
+msgstr "Vybrať"
+
+msgid "Select All"
+msgstr "Vybrať všetko"
+
+msgid "Select Objects"
+msgstr "Vybrať objekty"
+
+#, fuzzy
+msgid "Select:"
+msgstr "Vybrať:"
+
+msgid "Selected pages"
+msgstr "Vybrané strany"
+
+msgid "Selection"
+msgstr "Výber"
+
+#, fuzzy
+msgid "Selection Tool"
+msgstr "Výber"
+
+#, fuzzy
+msgid "Selective"
+msgstr "Selektívne"
+
+msgid "Send Backward"
+msgstr "Posunúť dozadu"
+
+#, fuzzy
+msgid "Send to Back"
+msgstr "Presunúť úplne dozadu"
+
+#, fuzzy
+msgid "Sensitivity"
+msgstr "Citlivosť"
+
+#, fuzzy
+msgid "Sent to {printer}"
+msgstr "Odoslané na tlačiareň {printer}"
+
+#, fuzzy
+msgid "Services"
+msgstr "Služby"
+
+msgid "Set"
+msgstr "Nastaviť"
+
+msgid "Set as Default"
+msgstr "Nastaviť ako predvolené"
+
+#, fuzzy
+msgid "Set:"
+msgstr "Súprava:"
+
+#, fuzzy
+msgid "Settings"
+msgstr "Nastavenia"
+
+#, fuzzy
+msgid "Settings:"
+msgstr "Nastavenia:"
+
+msgid "Settings…"
+msgstr "Nastavenia…"
+
+msgid "Shadow"
+msgstr "Tieň"
+
+#, fuzzy
+msgid "Shadows"
+msgstr "Tiene"
+
+#, fuzzy
+msgid "Shape"
+msgstr "Tvar"
+
+msgid "Shape Effects"
+msgstr "Efekty tvaru"
+
+#, fuzzy
+msgid "Shape:"
+msgstr "Tvar:"
+
+msgid "Shapes"
+msgstr "Tvary"
+
+msgid "Share"
+msgstr "Zdieľať"
+
+msgid "Sharpen"
+msgstr "Zaostriť"
+
+#, fuzzy
+msgid "Sharpness"
+msgstr "Ostrosť"
+
+#, fuzzy
+msgid "Shift"
+msgstr "Shift"
+
+#, fuzzy
+msgid "Short Lines"
+msgstr "Krátke čiary"
+
+#, fuzzy
+msgid "Short Strokes"
+msgstr "Krátke ťahy"
+
+#, fuzzy
+msgid "Shortcut"
+msgstr "Skratka"
+
+#, fuzzy
+msgid "Shortcuts"
+msgstr "Skratky"
+
+msgid "Show"
+msgstr "Zobraziť"
+
+#, fuzzy
+msgid "Show All"
+msgstr "Zobraziť všetko"
+
+#, fuzzy
+msgid "Show Grid"
+msgstr "Zobraziť mriežku"
+
+#, fuzzy
+msgid "Show Guides"
+msgstr "Zobraziť vodiace čiary"
+
+#, fuzzy
+msgid "Show in Folder"
+msgstr "Zobraziť v priečinku"
+
+#, fuzzy
+msgid "Show Mask"
+msgstr "Zobraziť masku"
+
+#, fuzzy
+msgid "Show Mesh"
+msgstr "Zobraziť sieť"
+
+#, fuzzy
+msgid "Show Rulers"
+msgstr "Zobraziť pravítka"
+
+msgid "Show rulers"
+msgstr "Zobraziť pravítka"
+
+#, fuzzy
+msgid "Show Tool Tips"
+msgstr "Zobraziť tipy nástrojov"
+
+#, fuzzy
+msgid "Show:"
+msgstr "Zobraziť:"
+
+#, fuzzy
+msgid "Sides:"
+msgstr "Strany:"
+
+#, fuzzy
+msgid "Simplify"
+msgstr "Zjednodušiť"
+
+msgid "Size"
+msgstr "Veľkosť"
+
+msgid "Size:"
+msgstr "Veľkosť:"
+
+#, fuzzy
+msgid "Sketch"
+msgstr "Skica"
+
+#, fuzzy
+msgid "Skew"
+msgstr "Skosiť"
+
+#, fuzzy
+msgid "Slice"
+msgstr "Výrez"
+
+#, fuzzy
+msgid "Slice Options"
+msgstr "Možnosti výrezu"
+
+#, fuzzy
+msgid "Slice Options…"
+msgstr "Možnosti výrezu…"
+
+#, fuzzy
+msgid "Slice Tool"
+msgstr "Výrez"
+
+#, fuzzy
+msgid "Slices"
+msgstr "Výrezy"
+
+#, fuzzy
+msgid "Small"
+msgstr "Malé"
+
+msgid "Small Caps"
+msgstr "Kapitálky"
+
+#, fuzzy
+msgid "Smart Blur"
+msgstr "Inteligentné rozostrenie"
+
+#, fuzzy
+msgid "Smart Blur…"
+msgstr "Inteligentné rozostrenie…"
+
+#, fuzzy
+msgid "Smart Guides"
+msgstr "Inteligentné vodiace čiary"
+
+#, fuzzy
+msgid "Smart quotes"
+msgstr "Typografické úvodzovky"
+
+#, fuzzy
+msgid "Smoothness"
+msgstr "Hladkosť"
+
+#, fuzzy
+msgid "Snap to Grid"
+msgstr "Prichytávať k mriežke"
+
+msgid "Soft"
+msgstr "Jemný"
+
+#, fuzzy
+msgid "Soft Light"
+msgstr "Mäkké svetlo"
+
+msgid "Soften"
+msgstr "Zjemniť"
+
+#, fuzzy
+msgid "Softness"
+msgstr "Mäkkosť"
+
+#, fuzzy
+msgid "Solarize"
+msgstr "Solarizovať"
+
+msgid "Sort"
+msgstr "Zoradiť"
+
+msgid "Sort by"
+msgstr "Zoradiť podľa"
+
+#, fuzzy
+msgid "Source"
+msgstr "Zdroj"
+
+#, fuzzy
+msgid "Source code on GitHub"
+msgstr "Zdrojový kód na GitHube"
+
+msgid "Spaces"
+msgstr "Medzery"
+
+msgid "Spacing"
+msgstr "Rozostupy"
+
+msgid "Spacing:"
+msgstr "Rozostupy:"
+
+#, fuzzy
+msgid "Spanish"
+msgstr "Španielčina"
+
+#, fuzzy
+msgid "Spatter"
+msgstr "Rozstrek"
+
+msgid "Special"
+msgstr "Špeciálne"
+
+#, fuzzy
+msgid "Speckle"
+msgstr "Škvrny"
+
+msgid "Speed"
+msgstr "Rýchlosť"
+
+msgid "Spelling"
+msgstr "Pravopis"
+
+#, fuzzy
+msgid "Spherize"
+msgstr "Sférické skreslenie"
+
+msgid "Split"
+msgstr "Rozdeliť"
+
+#, fuzzy
+msgid "Spot Color"
+msgstr "Priama farba"
+
+#, fuzzy
+msgid "Spray Radius"
+msgstr "Polomer rozprašovania"
+
+msgid "Square"
+msgstr "Štvorec"
+
+#, fuzzy
+msgid "Square Size"
+msgstr "Veľkosť štvorca"
+
+#, fuzzy
+msgid "sRGB IEC61966-2.1"
+msgstr "sRGB IEC61966-2.1"
+
+msgid "Stacked"
+msgstr "Skladaný"
+
+#, fuzzy
+msgid "Stained Glass"
+msgstr "Vitráž"
+
+#, fuzzy
+msgid "Stamp"
+msgstr "Pečiatka"
+
+msgid "Standard"
+msgstr "Štandardné"
+
+#, fuzzy
+msgid "Standard Ligatures"
+msgstr "Štandardné ligatúry"
+
+msgid "Star"
+msgstr "Hviezda"
+
+msgid "Start at:"
+msgstr "Začať od:"
+
+msgid "Statistics"
+msgstr "Štatistika"
+
+#, fuzzy
+msgid "Status"
+msgstr "Stav"
+
+msgid "Status Bar"
+msgstr "Stavový riadok"
+
+#, fuzzy
+msgid "Stippled"
+msgstr "Bodkované"
+
+msgid "Stop"
+msgstr "Zastaviť"
+
+#, fuzzy
+msgid "Strength"
+msgstr "Sila"
+
+#, fuzzy
+msgid "Stretch"
+msgstr "Roztiahnuť"
+
+msgid "Strikethrough"
+msgstr "Prečiarknutie"
+
+#, fuzzy
+msgid "Stroke"
+msgstr "Ťah"
+
+#, fuzzy
+msgid "Stroke Color"
+msgstr "Farba ťahu"
+
+#, fuzzy
+msgid "Stroke Length"
+msgstr "Dĺžka ťahu"
+
+#, fuzzy
+msgid "Stroke Options"
+msgstr "Možnosti ťahu"
+
+#, fuzzy
+msgid "Stroke:"
+msgstr "Ťah:"
+
+msgid "Studio"
+msgstr "Štúdio"
+
+msgid "Style"
+msgstr "Štýl"
+
+msgid "Style:"
+msgstr "Štýl:"
+
+msgid "Styles"
+msgstr "Štýly"
+
+#, fuzzy
+msgid "Stylize"
+msgstr "Štylizovať"
+
+#, fuzzy
+msgid "Subdivisions"
+msgstr "Podrozdelenia"
+
+msgid "Subject"
+msgstr "Predmet"
+
+msgid "Subscript"
+msgstr "Dolný index"
+
+#, fuzzy
+msgid "Subset"
+msgstr "Podmnožina"
+
+msgid "Subtitle"
+msgstr "Podnadpis"
+
+#, fuzzy
+msgid "Subtract"
+msgstr "Odčítať"
+
+#, fuzzy
+msgid "Sumi-e"
+msgstr "Sumi-e"
+
+#, fuzzy
+msgid "Summary"
+msgstr "Súhrn"
+
+msgid "Superscript"
+msgstr "Horný index"
+
+#, fuzzy
+msgid "Swatches"
+msgstr "Vzorkovník"
+
+msgid "Symbol"
+msgstr "Symbol"
+
+msgid "Symbols"
+msgstr "Symboly"
+
+#, fuzzy
+msgid "Sync with system"
+msgstr "Synchronizovať so systémom"
+
+msgid "System"
+msgstr "Systém"
+
+msgid "Tab"
+msgstr "Tabulátor"
+
+msgid "Table"
+msgstr "Tabuľka"
+
+msgid "Table style"
+msgstr "Štýl tabuľky"
+
+msgid "Tables"
+msgstr "Tabuľky"
+
+#, fuzzy
+msgid "Tabloid"
+msgstr "Tabloid"
+
+msgid "Tabs"
+msgstr "Tabulátory"
+
+#, fuzzy
+msgid "Taper"
+msgstr "Zúženie"
+
+#, fuzzy
+msgid "Target"
+msgstr "Cieľ"
+
+#, fuzzy
+msgid "Target:"
+msgstr "Cieľ:"
+
+#, fuzzy
+msgid "Temperature"
+msgstr "Teplota"
+
+msgid "Templates"
+msgstr "Šablóny"
+
+msgid "Text"
+msgstr "Text"
+
+#, fuzzy
+msgid "Text color"
+msgstr "Farba textu"
+
+msgid "Text:"
+msgstr "Text:"
+
+#, fuzzy
+msgid "Texture"
+msgstr "Textúra"
+
+msgid "The passwords don't match."
+msgstr "Heslá sa nezhodujú."
+
+#, fuzzy
+msgid "Theme"
+msgstr "Téma"
+
+msgid "Thickness"
+msgstr "Hrúbka"
+
+msgid "This document has no bookmarks."
+msgstr "Tento dokument nemá žiadne záložky."
+
+#, fuzzy
+msgid "Threshold"
+msgstr "Prah"
+
+#, fuzzy
+msgid "Thumbnails"
+msgstr "Miniatúry"
+
+#, fuzzy
+msgid "Tile"
+msgstr "Dlaždica"
+
+#, fuzzy
+msgid "Tile Size"
+msgstr "Veľkosť dlaždice"
+
+#, fuzzy
+msgid "Tilt"
+msgstr "Náklon"
+
+#, fuzzy
+msgid "Time"
+msgstr "Čas"
+
+#, fuzzy
+msgid "Timecode"
+msgstr "Časový kód"
+
+#, fuzzy
+msgid "Timeline"
+msgstr "Časová os"
+
+#, fuzzy
+msgid "Tint"
+msgstr "Tónovanie"
+
+#, fuzzy
+msgid "Tint Color"
+msgstr "Farba tónovania"
+
+msgid "Title"
+msgstr "Názov"
+
+#, fuzzy
+msgid "To"
+msgstr "Do"
+
+#, fuzzy
+msgid "Tolerance"
+msgstr "Tolerancia"
+
+#, fuzzy
+msgid "Tolerance:"
+msgstr "Tolerancia:"
+
+#, fuzzy
+msgid "Tool"
+msgstr "Nástroj"
+
+#, fuzzy
+msgid "Toolbars"
+msgstr "Panely nástrojov"
+
+msgid "Tools"
+msgstr "Nástroje"
+
+msgid "Top"
+msgstr "Hore"
+
+#, fuzzy
+msgid "Top Left"
+msgstr "Vľavo hore"
+
+#, fuzzy
+msgid "Top Right"
+msgstr "Vpravo hore"
+
+msgid "Top:"
+msgstr "Hore:"
+
+msgid "Total"
+msgstr "Spolu"
+
+#, fuzzy
+msgid "Total:"
+msgstr "Celkom:"
+
+msgid "Tracking"
+msgstr "Sledovanie"
+
+msgid "Transform"
+msgstr "Transformovať"
+
+msgid "Translate"
+msgstr "Preložiť"
+
+msgid "Transparency"
+msgstr "Priehľadnosť"
+
+#, fuzzy
+msgid "Transparent"
+msgstr "Priehľadné"
+
+#, fuzzy
+msgid "Trap…"
+msgstr "Vytvoriť presahy…"
+
+msgid "Triangle"
+msgstr "Trojuholník"
+
+#, fuzzy
+msgid "Turbulent"
+msgstr "Turbulentné"
+
+#, fuzzy
+msgid "Twirl"
+msgstr "Vír"
+
+#, fuzzy
+msgid "Twist"
+msgstr "Skrútenie"
+
+msgid "Type"
+msgstr "Typ"
+
+#, fuzzy
+msgid "Type Tool"
+msgstr "Text"
+
+msgid "Type:"
+msgstr "Typ:"
+
+#, fuzzy
+msgid "Typewriter"
+msgstr "Písací stroj"
+
+#, fuzzy
+msgid "Type…"
+msgstr "Typ…"
+
+msgid "Typing"
+msgstr "Písanie"
+
+msgid "Underline"
+msgstr "Podčiarknutie"
+
+msgid "Undo"
+msgstr "Späť"
+
+msgid "Undo {action}"
+msgstr "Vrátiť späť: {action}"
+
+msgid "Ungroup"
+msgstr "Zrušiť zoskupenie"
+
+#, fuzzy
+msgid "Uniform"
+msgstr "Rovnomerné"
+
+msgid "Union"
+msgstr "Zjednotenie"
+
+#, fuzzy
+msgid "Units"
+msgstr "Jednotky"
+
+#, fuzzy
+msgid "Unknown"
+msgstr "Neznáme"
+
+#, fuzzy
+msgid "Unlock"
+msgstr "Odomknúť"
+
+#, fuzzy
+msgid "Unsaved changes"
+msgstr "Neuložené zmeny"
+
+#, fuzzy
+msgid "Unsharp Mask"
+msgstr "Maska doostrenia"
+
+#, fuzzy
+msgid "Untitled"
+msgstr "Bez názvu"
+
+msgid "Up"
+msgstr "Hore"
+
+#, fuzzy
+msgid "Update"
+msgstr "Aktualizovať"
+
+#, fuzzy
+msgid "Updates"
+msgstr "Aktualizácie"
+
+msgid "UPPERCASE"
+msgstr "VEĽKÉ PÍSMENÁ"
+
+#, fuzzy
+msgid "Use Default"
+msgstr "Použiť predvolené"
+
+#, fuzzy
+msgid "User"
+msgstr "Používateľ"
+
+msgid "Username"
+msgstr "Používateľské meno"
+
+msgid "Value"
+msgstr "Hodnota"
+
+#, fuzzy
+msgid "Value:"
+msgstr "Hodnota:"
+
+#, fuzzy
+msgid "Variables"
+msgstr "Premenné"
+
+msgid "Version"
+msgstr "Verzia"
+
+#, fuzzy
+msgid "Version {version}"
+msgstr "Verzia {version}"
+
+msgid "Vertical"
+msgstr "Zvisle"
+
+msgid "Vertical Alignment"
+msgstr "Zvislé zarovnanie"
+
+#, fuzzy
+msgid "Vertical Type Tool"
+msgstr "Zvislý text"
+
+#, fuzzy
+msgid "Vertically"
+msgstr "Zvislo"
+
+#, fuzzy
+msgid "Very High"
+msgstr "Veľmi vysoké"
+
+#, fuzzy
+msgid "Vibrance"
+msgstr "Živosť farieb"
+
+#, fuzzy
+msgid "Video"
+msgstr "Video"
+
+msgid "View"
+msgstr "Zobraziť"
+
+#, fuzzy
+msgid "Violet"
+msgstr "Fialová"
+
+#, fuzzy
+msgid "Visibility"
+msgstr "Viditeľnosť"
+
+#, fuzzy
+msgid "Vivid Light"
+msgstr "Živé svetlo"
+
+msgid "Voice"
+msgstr "Hlas"
+
+msgid "W:"
+msgstr "Š:"
+
+#, fuzzy
+msgid "Warning"
+msgstr "Upozornenie"
+
+#, fuzzy
+msgid "Warnings"
+msgstr "Upozornenia"
+
+#, fuzzy
+msgid "Warp"
+msgstr "Deformovať"
+
+msgid "Watermark"
+msgstr "Vodotlač"
+
+msgid "Wave"
+msgstr "Vlna"
+
+#, fuzzy
+msgid "Wave…"
+msgstr "Vlna…"
+
+#, fuzzy
+msgid "Web"
+msgstr "Web"
+
+msgid "Website"
+msgstr "Webová lokalita"
+
+msgid "Weight"
+msgstr "Hrúbka"
+
+#, fuzzy
+msgid "Wet"
+msgstr "Mokré"
+
+#, fuzzy
+msgid "White"
+msgstr "Biela"
+
+#, fuzzy
+msgid "White Intensity"
+msgstr "Intenzita bielej"
+
+#, fuzzy
+msgid "White Is High"
+msgstr "Biela označuje výšky"
+
+#, fuzzy
+msgid "Whites"
+msgstr "Biele tóny"
+
+#, fuzzy
+msgid "Width"
+msgstr "Šírka"
+
+#, fuzzy
+msgid "Width and Height"
+msgstr "Šírka a výška"
+
+msgid "Width:"
+msgstr "Šírka:"
+
+msgid "Window"
+msgstr "Okno"
+
+#, fuzzy
+msgid "Windows"
+msgstr "Okná"
+
+msgid "Words"
+msgstr "Slová"
+
+#, fuzzy
+msgid "Working CMYK"
+msgstr "Pracovný CMYK"
+
+#, fuzzy
+msgid "Workspace"
+msgstr "Pracovný priestor"
+
+#, fuzzy
+msgid "Workspaces"
+msgstr "Pracovné priestory"
+
+#, fuzzy
+msgid "X"
+msgstr "X"
+
+#, fuzzy
+msgid "Y"
+msgstr "Y"
+
+#, fuzzy
+msgid "Yellow"
+msgstr "Žltá"
+
+msgid "Yes"
+msgstr "Áno"
+
+#, fuzzy
+msgid "yesterday"
+msgstr "včera"
+
+msgid "Your changes will be lost if you don't save them."
+msgstr "Ak zmeny neuložíte, stratia sa."
+
+msgid "Zoom"
+msgstr "Priblíženie"
+
+msgid "Zoom In"
+msgstr "Priblížiť"
+
+#, fuzzy
+msgid "Zoom in"
+msgstr "Priblížiť"
+
+msgid "Zoom Out"
+msgstr "Oddialiť"
+
+#, fuzzy
+msgid "Zoom out"
+msgstr "Oddialiť"
+
+#, fuzzy
+msgid "Zoom Tool"
+msgstr "Lupa"
+
+#, fuzzy
+msgctxt "unit"
+msgid "{n} B"
+msgstr "{n} B"
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] "{n} bajt"
+msgstr[1] "{n} bajty"
+msgstr[2] "{n} bajtov"
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} commit"
+msgid_plural "{n} commits"
+msgstr[0] "{n} commit"
+msgstr[1] "{n} commity"
+msgstr[2] "{n} commitov"
+
+#, fuzzy
+msgid "{n} files"
+msgstr "Počet súborov: {n}"
+
+#, fuzzy
+msgctxt "unit"
+msgid "{n} GB"
+msgstr "{n} GB"
+
+#, fuzzy
+msgctxt "unit"
+msgid "{n} GiB"
+msgstr "{n} GiB"
+
+#, fuzzy
+msgid "{n} h ago"
+msgstr "pred {n} h"
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} položka"
+msgstr[1] "{n} položky"
+msgstr[2] "{n} položiek"
+
+#, fuzzy
+msgctxt "unit"
+msgid "{n} KB"
+msgstr "{n} KB"
+
+#, fuzzy
+msgctxt "unit"
+msgid "{n} KiB"
+msgstr "{n} KiB"
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} Layer"
+msgid_plural "{n} Layers"
+msgstr[0] "{n} vrstva"
+msgstr[1] "{n} vrstvy"
+msgstr[2] "{n} vrstiev"
+
+#, fuzzy
+msgctxt "unit"
+msgid "{n} MB"
+msgstr "{n} MB"
+
+#, fuzzy
+msgctxt "unit"
+msgid "{n} MiB"
+msgstr "{n} MiB"
+
+#, fuzzy
+msgid "{n} min ago"
+msgstr "pred {n} min"
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} step"
+msgid_plural "{n} steps"
+msgstr[0] "{n} krok"
+msgstr[1] "{n} kroky"
+msgstr[2] "{n} krokov"
+
+#, fuzzy
+msgctxt "unit"
+msgid "{n} TB"
+msgstr "{n} TB"
+
+#, fuzzy
+msgctxt "unit"
+msgid "{n} TiB"
+msgstr "{n} TiB"
+
+#, fuzzy
+msgid "−Bin"
+msgstr "−Kôš"
+
+#, fuzzy
+msgid "● Recording"
+msgstr "● Nahrávanie"
